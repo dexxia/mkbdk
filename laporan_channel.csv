@@ -368,7 +368,6 @@ ENTERTAINMENT,AU,Diagnosis Murder,EN,https://i.mjh.nz/.r/10-diagnosismurder.m3u8
 ENTERTAINMENT,AU,DW English,EN,https://i.mjh.nz/.r/dw-news.m3u8
 ENTERTAINMENT,AU,Escape to the Country (1080p),CC-EN,https://amg00145-amg00145c11-samsung-au-6579.playouts.now.amagi.tv/playlist.m3u8
 ENTERTAINMENT,AU,Four in a Bed (720p),CC-EN EN,https://all3media-four-in-a-bed-1-au.samsung.wurl.tv/playlist.m3u8
-ENTERTAINMENT,AU,GOOD.,EN,https://c.mjh.nz/good-dot.m3u8
 ENTERTAINMENT,AU,H2,CC-EN EN,https://i.mjh.nz/.r/h2-fast.m3u8
 ENTERTAINMENT,AU,Inside Outside (720p),CC-EN EN,https://all3media-international-insideoutside-1-au.samsung.wurl.tv/playlist.m3u8
 ENTERTAINMENT,AU,Jamie Oliver,EN,https://i.mjh.nz/.r/10-jamieoliver.m3u8
@@ -380,7 +379,6 @@ ENTERTAINMENT,AU,Married At First Sight,CC-EN,https://i.mjh.nz/.r/married-at-fir
 ENTERTAINMENT,AU,MasterChef,EN,https://i.mjh.nz/.r/10-masterchef.m3u8
 ENTERTAINMENT,AU,Medical Emergency,EN,https://i.mjh.nz/.r/10-medical-emergency.m3u8
 ENTERTAINMENT,AU,Next Top Model,EN,https://i.mjh.nz/.r/10-nexttopmodel.m3u8
-ENTERTAINMENT,AU,NickTeen,EN,https://i.mjh.nz/.r/10-nickteen.m3u8
 ENTERTAINMENT,AU,Project Runway (1080p),CC-EN EN,https://amg02189-amg02189c1-samsung-au-5798.playouts.now.amagi.tv/playlist.m3u8
 ENTERTAINMENT,AU,Real Crime (1080p),EN,https://lds-realcrime-samsungau.amagi.tv/playlist.m3u8
 ENTERTAINMENT,AU,Redbull TV,CC-EN EN,https://i.mjh.nz/.r/redbull-tv.m3u8
@@ -616,6 +614,7 @@ ENTERTAINMENT,US,JOURNY TV (720p),CC-EN EN,https://d3s3a5c7f101eb.cloudfront.net
 ENTERTAINMENT,DE,Judge Judy (Germany),EN,https://jmp2.uk/plu-622f498d119b4c000719c0b7.m3u8
 ENTERTAINMENT,US,Judge Nosey,EN,https://jmp2.uk/plu-5e9decb953e157000752321c.m3u8
 ENTERTAINMENT,US,Just for Laughs GAGS (720p),CC-EN EN,https://dzmydakq7xf9n.cloudfront.net/playlist.m3u8
+ENTERTAINMENT,ES,La 2,CA EN ES EU GL,https://rtvelivestream.rtve.es/rtvesec/la2/la2_main_dvr.m3u8
 ENTERTAINMENT,ES,La 2 (Catalunya),CA EN ES EU GL,https://rtvelivestream.rtve.es/rtvesec/cat/la2_cat_main_dvr.m3u8
 ENTERTAINMENT,SE,Langt fra Bryggen,EN,https://jmp2.uk/plu-654a3fe6986ad20008a42add.m3u8
 ENTERTAINMENT,US,Let's Make A Deal Classic (1080p),CC-EN EN,https://d35koolwpjpqaf.cloudfront.net/playlist.m3u8
@@ -1048,8 +1047,8 @@ NEWS,US,CBS News Los Angeles (720p),EN,https://jmp2.uk/plu-5dc9b875e280c80009a8a
 NEWS,US,CBS News Los Angeles (720p),EN,https://jmp2.uk/plu-5dc481cda1d430000948a1b4.m3u8
 NEWS,US,CBS News Miami (720p),EN,https://jmp2.uk/plu-60fb299b79498900070b29e0.m3u8
 NEWS,US,CBS News Minnesota (720p),EN,https://jmp2.uk/plu-5eb1b0bf2240d8000732a09c.m3u8
-NEWS,US,CBS News New York (720p),EN,https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8
 NEWS,US,CBS News New York (720p),EN,https://jmp2.uk/plu-5dc9b8223687ff000936ed79.m3u8
+NEWS,US,CBS News New York (720p),EN,https://jmp2.uk/plu-5dc48170e280c80009a861ab.m3u8
 NEWS,US,CBS News Philadelphia (720p),EN,https://jmp2.uk/plu-5eb1b05ea168cc000767ba67.m3u8
 NEWS,US,CBS News Pittsburgh (720p),EN,https://jmp2.uk/plu-5eb1b17aa5277e00083f6521.m3u8
 NEWS,US,CBS News Sacramento (720p),EN,https://lineup.cbsivideo.com/playout/c1ed69db-6b71-4581-a937-a70ab4089f8a/index.m3u8
@@ -1569,7 +1568,6 @@ LAIN-LAIN,US,Qello Concerts (720p),EN,https://jmp2.uk/plu-696998915a0ae9e1b563f0
 LAIN-LAIN,US,QVC,EN,https://jmp2.uk/plu-5bdcdf1e851dd5632e2c11d1.m3u8
 LAIN-LAIN,US,QVC2,EN,https://jmp2.uk/plu-67817323dd7846fe546940dd.m3u8
 LAIN-LAIN,US,Rachael Ray Presents (1080p),EN,https://dhy1wwavvr8nc.cloudfront.net/Rachel_Ray_Presents.m3u8
-LAIN-LAIN,US,Rainbow Ruby (720p),CC SUBTITLES,https://dt9mwqwe98q7o.cloudfront.net/master.m3u8
 LAIN-LAIN,US,Rainy Day Vibes (1080p),CC-EN EN,https://d2fbuk9n5icao0.cloudfront.net/playlist.m3u8
 LAIN-LAIN,UK,Rally.TV FAST+ (1080p),CC-EN EN,https://di4fb7mbsq3nf.cloudfront.net/playlist.m3u8
 LAIN-LAIN,US,Real America's Voice (720p),CC-EN,https://d2jiqiw4g5lj5k.cloudfront.net/AVSamsung/AVSamsung.m3u8
@@ -1782,7 +1780,9 @@ LAIN-LAIN,UK,Wrestling Legends TV (720p),EN,https://jmp2.uk/plu-68c820525ec82769
 LAIN-LAIN,US,WWE Superstar Central (1080p),EN,https://dpv6ceilvhyrw.cloudfront.net/playlist.m3u8
 LAIN-LAIN,UK,Xena: Warrior Princess (720p),EN,https://jmp2.uk/plu-677fb0b33a225c2d0d8a17be.m3u8
 LAIN-LAIN,,Yu-Gi-Oh! – Pluto TV,EN,https://service-stitcher.clusters.pluto.tv/v1/stitch/embed/hls/channel/63eb82e24e83e70008ab735f/master.m3u8?deviceId=channel&deviceModel=web&deviceVersion=1.0&appVersion=1.0&deviceType=rokuChannel&deviceMake=rokuChannel&deviceDNT=1&advertisingId=channel&embedPartner=rokuChannel&appName=rokuchannel&is_lat=1&bmodel=bm1&content=channel&platform=web&tags=ROKU_CONTENT_TAGS&coppa=false&content_type=livefeed&rdid=channel&genre=ROKU_ADS_CONTENT_GENRE&content_rating=ROKU_ADS_CONTENT_RATING&studio_id=viacom&channel_id=channel
+NOSUB,MY,CinemaWorld Vietnam (720p),,http://antm.dynu.net:14285/rtp/232.84.1.44:8244
 NOSUB,MY,Maah TV (720p),,https://hls.maahtv.live/hls/stream.m3u8
+NOSUB,SG,HBO Asia (720p),,http://antm.dynu.net:14285/rtp/232.84.1.19:8088
 NOSUB,US,Adrenalina Pura TV (720p),ES,https://jmp2.uk/plu-61b793ccf571b80007b7a610.m3u8
 NOSUB,US,Adrenalina Pura TV Brazil,PT,https://jmp2.uk/plu-61b790b985706b00072cb797.m3u8
 NOSUB,US,Cine Adrenalina,ES,https://jmp2.uk/plu-5d8d164d92e97a5e107638d2.m3u8
@@ -1835,7 +1835,6 @@ NOSUB,US,24 Hour Free Movies (720p),,https://d1j2u714xk898n.cloudfront.net/sched
 NOSUB,US,30A TV Classic Movies (720p),,https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 NOSUB,US,ABN Bible Movies Channel (720p),,https://mediaserver.abnvideos.com/streams/abnbiblemovies.m3u8
 NOSUB,FR,Action (540p),,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/action/live.livx/playlist.m3u8
-NOSUB,GR,Action 24 (1080p) [Not 24/7],,http://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
 NOSUB,SA,Aflam (1080p),,https://shd-amg-fast.edgenextcdn.net/tx001/playlist.m3u8
 NOSUB,IR,Afra Film,,https://afrafhls.wns.live/hls/stream.m3u8
 NOSUB,IN,Alankar TV (720p),,https://livetv.tarangplus.in/alankar-origin/live/playlist.m3u8
@@ -1850,9 +1849,29 @@ NOSUB,US,American Horrors (480p),,http://107.167.7.162:8081/playlist/amhor/playl
 NOSUB,US,Aneflix Live (720p),,https://stream-cdn-iad.vaughnsoft.net/play/live_a_neflix01.flv
 NOSUB,IN,Anmol Cinema (576p),,http://103.175.73.12:8080/live/271/271_0.m3u8
 NOSUB,IN,Anmol Cinema 2 (576p),,http://103.175.73.12:8080/live/257/257_0.m3u8
+NOSUB,RU,ANTENNA 2000s Movies,,https://live.antenna-tv.com/2000s/index.m3u8
+NOSUB,RU,ANTENNA Adventure,,https://live.antenna-tv.com/priklyucheniya/index.m3u8
+NOSUB,RU,ANTENNA Amoral,,https://live.antenna-tv.com/amoral/index.m3u8
+NOSUB,RU,ANTENNA China & Hong Kong,,https://live.antenna-tv.com/kitay/index.m3u8
+NOSUB,RU,ANTENNA Crime,,https://live.antenna-tv.com/kriminal-film/index.m3u8
+NOSUB,RU,ANTENNA Detective,,https://live.antenna-tv.com/detektivy/index.m3u8
+NOSUB,RU,ANTENNA Disaster Movies,,https://live.antenna-tv.com/katastrofy/index.m3u8
+NOSUB,RU,ANTENNA Epics & Legends,,https://live.antenna-tv.com/epos/index.m3u8
+NOSUB,RU,ANTENNA Fantasy,,https://live.antenna-tv.com/fentezi/index.m3u8
+NOSUB,RU,ANTENNA German Cinema,,https://live.antenna-tv.com/nemeckoe/index.m3u8
+NOSUB,RU,ANTENNA History Movies,,https://live.antenna-tv.com/istoriya/index.m3u8
+NOSUB,RU,ANTENNA Horror,,https://live.antenna-tv.com/uzhasy/index.m3u8
+NOSUB,RU,ANTENNA Korean Cinema,,https://live.antenna-tv.com/koreyskoe/index.m3u8
+NOSUB,RU,ANTENNA Mafia & Gangsters,,https://live.antenna-tv.com/mafiya/index.m3u8
+NOSUB,RU,ANTENNA Martial Arts,,https://live.antenna-tv.com/boevye-iskusstva/index.m3u8
+NOSUB,RU,ANTENNA Monsters & Zombies,,https://live.antenna-tv.com/monstry/index.m3u8
+NOSUB,RU,ANTENNA New Releases,,https://live.antenna-tv.com/novinki/index.m3u8
+NOSUB,RU,ANTENNA War,,https://live.antenna-tv.com/voennye/index.m3u8
+NOSUB,RU,ANTENNA Westerns,,https://live.antenna-tv.com/vesterny/index.m3u8
 NOSUB,IN,Asianet Cinema (576p),,https://b-tr1.planetcast.in/asianet/master.m3u8
 NOSUB,IN,Asianet Movies (396p),,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:asianetmovies.smil/chunklist_b1928000.m3u8
 NOSUB,GT,Aurora Media Films (720p),,https://cdn.streamhispanatv.net:3417/live/auroramflive.m3u8
+NOSUB,BR,AXN (Brazil) (720p),,http://170.83.16.50/AXN/index.m3u8
 NOSUB,DE,AXN Black (Germany),,http://46.244.99.71:8181/stream/35/index.m3u8
 NOSUB,US,AXN Black (United States) Czech Republic,,http://88.212.15.50/live/test_black/playlist.m3u8
 NOSUB,US,AXN Black (United States) Poland (576p),,http://185.227.34.179:8080/axn-black/index.m3u8
@@ -1886,6 +1905,7 @@ NOSUB,US,Cine Sony (720p),,http://186.148.196.82:8001/play/a0a4
 NOSUB,ES,Cine Western (Spain) (1080p),,https://d2nq34q0i1r3la.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-awohw8g217ho8/CineWestern_ES.m3u8
 NOSUB,FR,Cine+ Classic (1080p),,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F1398934027
 NOSUB,BG,cine.box,,http://212.70.131.37:8000/play/a08b
+NOSUB,US,Cinecanal (1080p),,http://15.204.246.24:8080/CinecanalHD/index.m3u8
 NOSUB,US,Cinecanal Pacific (1080p),,http://138.121.15.230:9002/CINECANAL/index.m3u8
 NOSUB,MN,Cinema,,https://cdn4.skygo.mn/live/disk1/CinemaTV/HLSv3-FTA/CinemaTV.m3u8
 NOSUB,RU,Cinema (Russia) (1080p),,https://stream8.cinerama.uz/1227/tracks-v1a1/mono.m3u8
@@ -2004,9 +2024,11 @@ NOSUB,IN,MH One Movies (576p),,https://fta.ektv.in/live/639/master.m3u8
 NOSUB,EG,Mix Hollywood (1080p),,https://ml-pull-hwc.myco.io/MixTV/hls/index.m3u8
 NOSUB,MN,MN+ (720p),,https://cdn4.skygo.mn/live/disk1/MNplus91/HLSv3-FTA/MNplus91.m3u8
 NOSUB,BD,Movie Bangla,,http://alvetv.com/moviebanglatv/8080/index.m3u8
+NOSUB,IN,Movie Punjab (720p),,https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8
 NOSUB,BG,Movie Star (720p),,https://shift03.isp.bg/MovieStar/index.m3u8
 NOSUB,MN,MovieBox,,https://cdn4.skygo.mn/live/disk1/Moviebox/HLSv3-FTA/Moviebox.m3u8
 NOSUB,SA,Movies Action (1080p),,https://shd-amg-fast.edgenextcdn.net/tx011/playlist.m3u8
+NOSUB,IN,Movies Now HD (576p),,http://27.124.71.27/Movies_Now/index.m3u8
 NOSUB,SA,Movies Thriller (1080p),,https://shd-amg-fast.edgenextcdn.net/tx012/playlist.m3u8
 NOSUB,US,Movies! KPVM-LD (480p),,https://2-fss-2.streamhoster.com/pl_120/206858-4412962-1/playlist.m3u8
 NOSUB,HU,Mozi+,,http://88.212.7.14/live/mozi_plusz/index.m3u8
@@ -2050,7 +2072,6 @@ NOSUB,IN,Raj Digital Plus (1080p),,https://livestream.rajtv.tv/hlslive/Admin/px0
 NOSUB,RU,Rodnoe Kino (1080p),,https://stream8.cinerama.uz/1052/tracks-v1a1/mono.m3u8
 NOSUB,SA,Rotana Cinema KSA (540p),,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/rotana_cinema/live.livx/playlist.m3u8
 NOSUB,US,Runtime Espanol (720p),,https://run-rt-uh-roku.otteravision.com/run/rt_uh/rt_uh.m3u8
-NOSUB,AT,ServusTV (576p),,https://s6.hopslan.com/servuz1/index.m3u8
 NOSUB,IN,Shemaroo Josh (576p),,https://cdn.pishow.tv/ott/live/337/master.m3u8
 NOSUB,IN,Shubh Cinema TV (720p),,https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
 NOSUB,KZ,Silk Way Cinema (1080p) [Geo-blocked],,https://stream.qazcdn.net/ex6r514/silkwaycinema/index.m3u8
@@ -2058,6 +2079,8 @@ NOSUB,IR,SL 1,,https://slonehls.wns.live/hls/stream.m3u8
 NOSUB,IR,SL 2,,https://sltwohls.wns.live/hls/stream.m3u8
 NOSUB,RU,Smotrim 100% Gorkogo (1080p),,https://stream.smotrim.ru/hls2/fasttv07/playlist_3.m3u8
 NOSUB,RU,Smotrim 100% Klassika (1080p),,https://stream.smotrim.ru/hls2/fasttv03/playlist_3.m3u8
+NOSUB,IN,Sonar Bangla (360p),,https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
+NOSUB,IN,Soneri Cinema (360p),,https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8
 NOSUB,IN,Sony Max (720p),,https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 NOSUB,US,Sony Movies (United States) (720p),,https://a-cdn.klowdtv.com/live1/smc_720p/playlist.m3u8
 NOSUB,FR,Sony One Favoris (1080p),,https://49d735318d6b4c30a24a7997ea594e1b.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-820-FR-SONYONEFAVORIS-LG_FR/playlist.m3u8
@@ -2065,6 +2088,7 @@ NOSUB,FR,Sony One Hits Action (1080p),,https://5098a8b860504a3690fd2e7c0a18d68f.
 NOSUB,FR,Sony One Hits Comedie (1080p),,https://7aa9671895264ec9a384dfed1b992171.mediatailor.us-west-2.amazonaws.com/v1/master/ba62fe743df0fe93366eba3a257d792884136c7f/LINEAR-818-FR-SONYONEHITSCOMDIE-LG_FR/playlist.m3u8
 NOSUB,US,Star Action (720p),,http://85.237.89.159:3342/ar-s/STAR-Action-HD/index.m3u8
 NOSUB,CL,Star Channel (Chile) (720p),,http://138.121.15.230:9002/STAR-CHANNEL/index.m3u8
+NOSUB,US,Star Channel Latin America (1080p),,http://15.204.246.24:8080/STARCHANNELHD/index.m3u8
 NOSUB,RU,Star Family (1080p),,https://dash2.antik.sk/live/test_star_family_atktv/playlist.m3u8
 NOSUB,IN,Star Maa Movies HD (720p),,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:maamovies.smil/chunklist_b2628000.m3u8
 NOSUB,IN,Studio One + (720p),,https://cdn.pishow.tv/ott/live/276/master.m3u8
@@ -2077,6 +2101,7 @@ NOSUB,FR,TF1 Series Films (1080p),,https://r.eu.cdn-redge.media/livehls/oeu/mt/l
 NOSUB,IN,Thalaa TV (1080p),,https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8
 NOSUB,IN,The Movie Club (1080p),,https://mumbai-edge.smartplaytv.in/TheMovieClub/index.m3u8
 NOSUB,IN,Tolly TV (1080p),,https://streams2.sofast.tv/ptnr-khabriya/title-TOLLY-TV-TEL_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/9bb55dff-7a74-43aa-bcf7-ea537e8b9e92/manifest.m3u8
+NOSUB,RU,TV 21 (576p),,http://178.134.1.158:8081/TVXXI/index.m3u8
 NOSUB,RU,TV1000 Russian Kino Global,,http://213.91.179.28:8000/play/a0bx
 NOSUB,SX,TVCARiB Cinema (720p) [Not 24/7],,https://cdn.mycloudstream.io/hls/live/broadcast/l3vslw4i/index.m3u8
 NOSUB,UA,Tvoye Kino Action,,http://194.213.121.1:4321/udp/228.0.3.174:1234
@@ -2090,7 +2115,7 @@ NOSUB,UA,Viasat Kino Comedy,,http://138.201.201.47/playlist.php?id=viasat_comedy
 NOSUB,UA,Viasat Kino World,,http://138.201.201.47/playlist.php?id=viasat_world
 NOSUB,RU,viju TV1000 action (1080p),,https://stream8.cinerama.uz/1225/tracks-v1a1/mono.m3u8
 NOSUB,RU,viju TV1000 russkoe (1080p),,https://stream8.cinerama.uz/1058/tracks-v1a1/mono.m3u8
-NOSUB,US,Warner Channel (1080p),,https://cdnbarinas.tvzamora.com/warner/index.m3u8
+NOSUB,US,Warner Channel Mexico (1080p) [Geo-blocked],,http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
 NOSUB,CZ,Warner TV (Czech Republic),,http://88.212.15.50/live/warner_tv/index.m3u8
 NOSUB,US,Warner TV Asia (720p),,https://cdn4.skygo.mn/live/disk1/Warner/HLSv3-FTA/Warner.m3u8
 NOSUB,US,Watch it Scream! (720p),,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
@@ -2101,9 +2126,11 @@ NOSUB,AR,Xtrema Terror,,https://stmv6.voxtvhd.com.br/cineterror/cineterror/playl
 NOSUB,IN,ZB Cinema (1080p),,https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 NOSUB,IN,Zee Action (576p),,http://103.175.73.12:8080/live/270/270_0.m3u8
 NOSUB,IN,Zee Cinema HD (1080p),,https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
+NOSUB,ID,VTV (Indonesia) (720p),,https://flv.intechmedia.net/live/ch107.m3u8
 NOSUB,SG,Cartoon Network Asia HD (720p),,https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
 NOSUB,SG,Cartoon Network Asia Vietnam (720p),,http://antm.dynu.net:14285/rtp/232.84.1.16:8070
 NOSUB,SG,Cartoonito Asia HD (720p),,http://cdn4.skygo.mn/live/disk1/Boomerang/HLSv3-FTA/Boomerang.m3u8
+NOSUB,SG,Nickelodeon Asia HD (1080i),,http://217.131.2.164:9999/stream/test/nickth/master.m3u8
 NOSUB,SG,ZooMoo (1080p),,https://zoomoo-samsungau.amagi.tv/playlist.m3u8
 NOSUB,SG,ZooMoo (1080p),,https://d1bpufuvfayfg8.cloudfront.net/ZooMoo.m3u8
 NOSUB,AU,Adult Animation,,https://i.mjh.nz/.r/10-adultanimation.m3u8
@@ -2119,7 +2146,7 @@ NOSUB,UK,Cartoon Network CEE Poland,POL,http://92.114.85.87:8007/play/a009
 NOSUB,US,Comedy Central South Park,PT,https://jmp2.uk/plu-609ae66b359b270007869ff1.m3u8
 NOSUB,US,Comedy Central South Park LatAm,ES,https://jmp2.uk/plu-609ae5cd48d3200007b0a98e.m3u8
 NOSUB,IE,Cula4 (576p) [Not 24/7],?,http://41.180.140.146:4200/bysid/2106
-NOSUB,DE,Disney TV (576p),DEU,https://s6.hopslan.com/disneyX/index.m3u8
+NOSUB,BE,Disney Channel (Belgium),DUT,http://93.92.17.139:9981/stream/channelid/2102298310?profile=pass
 NOSUB,US,Hey Arnold!,ES,https://jmp2.uk/plu-66c79221b1a34600087e264d.m3u8
 NOSUB,DE,KiKA (1080p) [Not 24/7],DE,https://kikahls.akamaized.net/hls/live/2022690/livetvkika_ww/master.m3u8
 NOSUB,US,Las Tortugas Ninja (720p),ES,https://jmp2.uk/plu-63dd5d7a4e83e700088fbca8.m3u8
@@ -2162,7 +2189,6 @@ NOSUB,CL,13 Kids (1080p),,https://origin.dpsgo.com/ssai/event/LhHrVtyeQkKZ-Ye_xE
 NOSUB,US,3ABN Kids (720p),,https://3abn.bozztv.com/3abn2/Kids_live/smil:Kids_live.smil/playlist.m3u8
 NOSUB,PL,4 Fun Kids (576i),,https://stream.4fun.tv:8889/hls/4fk.m3u8
 NOSUB,BJ,ADO TV (720p),,https://strhls.streamakaci.tv/ortb/ortb2-multi/playlist.m3u8
-NOSUB,US,Adult Swim Aqua Teen Hunger Force (1080p) [Geo-blocked],,https://adultswim-vodlive.cdn.turner.com/live/aqua-teen/stream.m3u8
 NOSUB,US,Adult Swim Primal (1080p) [Not 24/7],,https://adultswim-vodlive.cdn.turner.com/live/primal/stream.m3u8
 NOSUB,US,Adult Swim Rick and Morty (1080p) [Geo-blocked],,https://adultswim-vodlive.cdn.turner.com/live/rick-and-morty/stream.m3u8
 NOSUB,US,Adult Swim Robot Chicken (1080p) [Geo-blocked],,https://adultswim-vodlive.cdn.turner.com/live/robot-chicken/stream.m3u8
@@ -2172,15 +2198,16 @@ NOSUB,IQ,Afarin Baxcha (1080p),,https://5dcabf026b188.streamlock.net/afarinTV/li
 NOSUB,IQ,Afarin TV (720p) [Not 24/7],,https://65f16f0fdfc51.streamlock.net/afarinTV/livestream/playlist.m3u8
 NOSUB,KE,Akili Kids! (720p),,https://m6.livecdn.io/akilikids.co.ke/akilikids.smil/playlist.m3u8
 NOSUB,DZ,Amou Yazid TV (576p),,http://mkstream.servehttp.com:1940/AmouYazid/ay1/playlist.m3u8
+NOSUB,RU,ANTENNA Anime,,https://live.antenna-tv.com/anime/index.m3u8
+NOSUB,RU,ANTENNA Cartoons,,https://live.antenna-tv.com/multfilmy/index.m3u8
+NOSUB,RU,ANTENNA Kids,,https://live.antenna-tv.com/detskoe/index.m3u8
 NOSUB,UZ,Aqlvoy (1080p),,https://stream8.cinerama.uz/1205/tracks-v1a1/mono.m3u8
 NOSUB,IL,Arutz HaYeladim (720p),,https://r.il.cdn-redge.media/livehls/oil/freetv/live/kids_channel/live.livx/playlist.m3u8
 NOSUB,SA,Atfal & Mawaheb TV (1080p),,https://5aafcc5de91f1.streamlock.net/atfal1.com/atfal2/playlist.m3u8
 NOSUB,RU,Baby Time (576p),,http://178.134.1.158:8081/babytime/index.m3u8
 NOSUB,US,BabyFirst (720p),,https://cdn.fast.jwp.services/v1/channel/1_jB6940Ei_TvhvIHDL/manifest.m3u8
 NOSUB,KZ,Balapan HD (1080p),,https://balapantv-stream.qazcdn.com/balapantv/balapantv/playlist.m3u8
-NOSUB,KZ,Balapan International (1080p),,https://live-3.otcnet.ru/Balapan/index.m3u8
 NOSUB,IT,BeJoy.kids (1080p),,https://stream.paroledivita.org/bejoy.m3u8
-NOSUB,BJ,Benin TV Junior (720p),,https://srtblive.streamakaci.tv/ortb/ortb2-multi/playlist_dvr.m3u8
 NOSUB,IT,Boing (Italy) HD (1080p),,https://boing.akamaized.net/6380392800112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDM5MjgwMDExMiJ9.0RWQ0yZrauU0cHSnbpBYhgyRPeq1Lyw6nOn_fo7_cg0/playlist-hls.m3u8
 NOSUB,UZ,Bolajon (576p),,https://stream8.cinerama.uz/1007/playlist.m3u8
 NOSUB,TH,Boom (576p),,https://live-us1.thaimomo.com/live-as/chboomerang-2/chunklist_w135479847.m3u8
@@ -2201,19 +2228,19 @@ NOSUB,UK,Cartoon Network CEE Czech Republic,,http://88.212.7.14/live/test_cartoo
 NOSUB,UK,Cartoon Network CEE Ukraine (576p),,http://45.132.87.69:8080/cartoon_network/index.m3u8
 NOSUB,US,Cartoon Network Latin America Brazil,,https://cdn-1.netplaygo.com.br/CARTOON_NETWORK/tracks-v1a1/mono.m3u8
 NOSUB,US,Cartoon Network Latin America South Pacific (1080p),,https://cdnbarinas.tvzamora.com/cartoon_network/index.m3u8
-NOSUB,UK,Cartoon Network Western Europe Portugal (1080p),,https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/2672740913728a31b548ec
 NOSUB,UK,Cartoonito CEE Bulgary,,http://213.91.179.28:8000/play/a0c7
 NOSUB,UK,Cartoonito CEE Czechia,,http://88.212.7.14/live/test_boomerang_tizen/playlist.m3u8
 NOSUB,IT,Cartoonito HD (720p),,https://boing.akamaized.net/6380673432112/eu-central-1/6284318116001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0Ijoib3dwbnN1LmVncmVzcy5haGc3NmwiLCJhY2NvdW50X2lkIjoiNjI4NDMxODExNjAwMSIsImVobiI6ImJvaW5nLmFrYW1haXplZC5uZXQiLCJpc3MiOiJibGl2ZS1wbGF5YmFjay1zb3VyY2UtYXBpIiwic3ViIjoicGF0aG1hcHRva2VuIiwiYXVkIjpbIjYyODQzMTgxMTYwMDEiXSwianRpIjoiNjM4MDY3MzQzMjExMiJ9.WACYETOZxZYmZHRpxwRrATxVZQBdSoeaWdfhtLKx1kI/playlist-hls.m3u8
+NOSUB,UK,CBeebies Asia Vietnam (720p),,http://antm.dynu.net:14285/rtp/232.84.3.200:11122
 NOSUB,CN,CCTV-14 HD (1080p),,http://74.91.26.218:82/live/cctv14hd.m3u8
 NOSUB,IN,Chithiram (576p),,https://cdn.pishow.tv/ott/live/1243/master.m3u8
 NOSUB,US,Christian Youth Channel CYC (1080p),,http://media3.smc-host.com:1935/cycnow.com/smil:cyc.smil/playlist.m3u8
 NOSUB,ES,Clan (1080p),,https://lge-lgla2.otteravision.com/lge/lgcla/lgcla.m3u8
 NOSUB,CZ,CT Decko (1080p),,http://88.212.15.50/live/ct_art_avc_25p/playlist.m3u8
-NOSUB,AL,Cufo (1080p),,https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/49274168ddaab25fc722
 NOSUB,RO,DeParinti.ro (576p),,https://live77cdn2.antenaplay.ro/live2_fast/ch4/stream.m3u8
 NOSUB,RU,Detskiy (576p),,https://stream8.cinerama.uz/1033/tracks-v1a1/mono.m3u8
 NOSUB,HN,Dios Te Ve Kids (720p),,https://s.emisoras.tv:8081/diostevekids/index.m3u8
+NOSUB,US,Discovery Kids Latin America Brazil (720p) [Geo-blocked],,http://15.204.246.24:8080/DiscoveryKidsHD/index.m3u8
 NOSUB,BG,Disney Channel (Bulgaria) (576i),,http://87.120.179.187:8000/play/a010
 NOSUB,CZ,Disney Channel (Czech Republic),,http://88.212.15.50/live/test_disney/playlist.m3u8
 NOSUB,FR,Disney Channel (France),,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F11741266772bc970bcdea5
@@ -2222,6 +2249,7 @@ NOSUB,JP,Disney Channel (Japan),,http://103.255.250.188:5002/bs24.m3u8?channel=z
 NOSUB,PL,Disney Channel (Poland) HD (1080p),,http://185.227.34.179:8080/disney-channel-hd/index.m3u8
 NOSUB,US,Disney Channel (United States) (720p),,http://4.30.180.36:8420/disneychannel/index.m3u8?token=test
 NOSUB,UK,Disney Channel EMEA (576p),,http://5.57.74.130/Disney/index.m3u8
+NOSUB,AR,Disney Channel Latin America (1080p),,http://15.204.246.24:8080/DisneyHD/index.m3u8
 NOSUB,AR,Disney Channel Latin America North (576p),,http://138.121.15.230:9002/DISNEY-CHANNEL/index.m3u8
 NOSUB,CZ,Disney Junior (Czech Republic),,http://88.212.15.50/live/test_disney_junior/playlist.m3u8
 NOSUB,PL,Disney XD (576p),,http://185.227.34.179:8080/disney-xd/index.m3u8
@@ -2241,6 +2269,7 @@ NOSUB,VE,eSports Max TV (1080p),,https://cdnlive.klicgo.net/esportsmax/live/play
 NOSUB,CR,Extrema Kids TV (1080p) [Not 24/7],,https://627bb251f23c7.streamlock.net:444/ExtremaKids/ExtremaKids/playlist.m3u8
 NOSUB,FR,France 4 (1080p),,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/france_4/live.livx/playlist.m3u8
 NOSUB,US,Free Stuff (576p) [Not 24/7],,https://31u.duckdns.org/hls/stream.m3u8
+NOSUB,CN,Fujian Children's Channel,,http://ip1.xiaomidadi.cn:8004/pull/gxKimx73f16rgA4w/hls.m3u8
 NOSUB,CN,FZTV-4 Children 少儿频道,,http://live.zohi.tv/video/s10001-fztv-4/index.m3u8
 NOSUB,BR,Geekdot (720p),,https://stream.ichibantv.com:3764/hybrid/play.m3u8
 NOSUB,US,Giggle Mug (576p),,https://tvsen3.aynaott.com/uYpFg3RV/index.m3u8
@@ -2286,11 +2315,10 @@ NOSUB,FR,Nickelodeon (France) (720p),,https://r.eu.cdn-redge.media/livehls/oeu/m
 NOSUB,DE,Nickelodeon (Germany),,https://ma.anixa.tv/clips/stream/nickelodeon/playlist.php
 NOSUB,HU,Nickelodeon (Hungary),,http://88.212.7.14/live/test_nickelodeon_hu_1200_atk/playlist.m3u8
 NOSUB,NL,Nickelodeon (Netherlands) HD (1080i),,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fgeil.to%2Flive%2Fplay%2F3652339071
-NOSUB,PL,Nickelodeon (Poland) (1080p),,https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/5189779876700e71d303b
-NOSUB,PT,Nickelodeon (Portugal) (1080p),,https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/398241518529a84217dd1f
 NOSUB,AE,Nickelodeon Arabia (1080i),,http://85.237.89.159:3342/ar-s/Nickelodeon/index.m3u8
 NOSUB,KZ,Nickelodeon CIS (1080p),,https://stream8.cinerama.uz/1500/playlist.m3u8
 NOSUB,BE,Nickelodeon Flanders,,http://93.92.17.139:9981/stream/channelid/788918401?profile=pass
+NOSUB,UK,Nickelodeon Global (576p),,http://62.210.114.45:4321/stream/nickelodeonruslithuania/master.m3u8
 NOSUB,FR,Nickelodeon Junior (720p),,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/nickelodeon_junior/live.livx/playlist.m3u8
 NOSUB,US,Nickelodeon Latin America (1080p),,http://181.78.79.131:8000/play/a0qm
 NOSUB,CZ,Nicktoons (Czech Republic),,http://88.212.15.50/live/test_nicktoons/playlist.m3u8
@@ -2332,6 +2360,7 @@ NOSUB,US,Toon Goggles (720p) [Geo-blocked],,https://tg-tg-xumo.otteravision.com/
 NOSUB,US,Toon Time (576p),,https://playout.vidiyo.com/api/v1/streams/m9a4ueygv2dtetpxmjicauwey8mn3e0c/playlist/1080p.m3u8
 NOSUB,US,Toonami Aftermath (480p),,http://api.toonamiaftermath.com:3000/est/playlist.m3u8
 NOSUB,US,Toonami Aftermath West (480p),,http://api.toonamiaftermath.com:3000/pst/playlist.m3u8
+NOSUB,US,Tooncast Brazil (720p),,http://170.83.16.50/TOONCAST/index.m3u8
 NOSUB,RO,TraLaLa DSN,,https://hls01ns.antenaplay.ro/hls/tralala-desene-animate-hd/index.m3u8
 NOSUB,RO,TraLaLa TV,,https://hls01ns.antenaplay.ro/hls/tralala-hd/index.m3u8
 NOSUB,TR,TRT Cocuk (1440p),,https://tv-trtcocuk.medya.trt.com.tr/master.m3u8
@@ -2369,12 +2398,12 @@ NOSUB,ID,Caruban TV (1080p),,https://stream.carubantv.id/hls/0/stream.m3u8
 NOSUB,ID,Dens Food Channel [Not 24/7],,https://op-flashcon-digdayahd-1.dens.tv/h/h221/02.m3u8
 NOSUB,ID,Dhoho TV (720p),,https://dhohotv.siar.us/dhohotv/live/playlist.m3u8
 NOSUB,ID,Duta TV (360p) [Not 24/7],,https://dutatv.siar.us/dutatv/live/playlist.m3u8
+NOSUB,ID,Efarina TV (720p),,https://live.efarinatv.com/hls/bgtaufikganteng.m3u8
 NOSUB,ID,Ficom Channel (720p),,https://v3.siar.us/ficomchannel/live/playlist.m3u8
 NOSUB,ID,Garuda TV (1080p),,https://hgmtv.com:19360/garudatvlivestreaming/garudatvlivestreaming.m3u8
 NOSUB,ID,Indonesiana.TV (720p),,https://tvstreamcast.com/indonesiana.m3u8
 NOSUB,ID,Jambi TV,,https://jambitv.globaldigitalcore.com/hls/sah5tu7Eiveepohyieyie3OoteL2anga.m3u8
 NOSUB,ID,Jawa Pos TV Jakarta (720p),,http://122.248.43.242:1935/JAWAPOSTVJKT/_definst_/myStream/playlist.m3u8
-NOSUB,ID,Jek TV (720p) [Not 24/7],,http://27.124.81.245:1935/jektv/myStream/playlist.m3u8
 NOSUB,ID,JTV (720p),,http://122.248.43.242:1935/JTVSURABAYA/_definst_/myStream/playlist.m3u8
 NOSUB,ID,JTV Kediri (1080p) [Not 24/7],,http://122.248.43.242:1935/JTVKEDIRI/_definst_/myStream/playlist.m3u8
 NOSUB,ID,JTV Madiun (720p),,http://122.248.43.242:1935/JTVMADIUN/_definst_/myStream/playlist.m3u8
@@ -2388,7 +2417,6 @@ NOSUB,ID,Moji (480p),,https://op-flashcon-digdayahd-1.dens.tv/h/h207/01.m3u8
 NOSUB,ID,Music Information Channel (720p),,https://mic.siar.us/mic/live/mic.m3u8
 NOSUB,ID,Nusantara TV (1080p),,https://nusantaratv.siar.us/nusantaratv/live/playlist.m3u8
 NOSUB,ID,PONTV (720p),,http://122.248.43.242:1935/PONTV/_definst_/myStream/playlist.m3u8
-NOSUB,ID,Puja TV Aceh (1080p) [Not 24/7],,https://pujatv.siar.us/live/pujatv.m3u8
 NOSUB,ID,RCTV (Indonesia) (720p) [Not 24/7],,https://v10.siar.us/rctv/live/playlist.m3u8
 NOSUB,ID,Riau TV (1080p) [Not 24/7],,http://122.248.43.242:1935/RIAUTV/_definst_/myStream/playlist.m3u8
 NOSUB,ID,Rodja TV (720p),,https://rodjatv.com/rodjatv/live.m3u8
@@ -2397,6 +2425,7 @@ NOSUB,ID,Salira TV (720p),,https://live.salira.tv/p/3870/hybrid/play.m3u8
 NOSUB,ID,Sampit TV (720p) [Not 24/7],,https://sampit-tv.siar.us/live/sampit-tv.m3u8
 NOSUB,ID,Sangaji TV (720p),,https://cdn.adyadigitalteknologi.com:8090/vod/relay.m3u8
 NOSUB,ID,SMTV (720p),,https://e.siar.us/live/smtv.m3u8
+NOSUB,ID,Sriwijaya TV (720p) [Not 24/7],,https://sriwijayatv.siar.us/live/sriwijayatv.m3u8
 NOSUB,ID,Stara TV (720p),,https://stream.staratv.id/hls/0/stream.m3u8
 NOSUB,ID,Stara TV Bandung (1080p),,https://bandung.staratv.id/hls/0/stream.m3u8
 NOSUB,ID,Stara TV Bojonegoro (720p),,https://bojonegoro.staratv.id/hls/stream.m3u8
@@ -2404,6 +2433,7 @@ NOSUB,ID,Stara TV Cianjur (720p),,https://cianjur.staratv.id/hls/0/stream.m3u8
 NOSUB,ID,Stara TV Jakarta (1080p),,https://jakarta.staratv.id/hls/0/stream.m3u8
 NOSUB,ID,Stara TV Malang (1080p),,https://malang.staratv.id/hls/0/stream.m3u8
 NOSUB,ID,Stara TV Parahyangan (720p),,https://parahyangan.staratv.id/hls/0/stream.m3u8
+NOSUB,ID,TATV (720p) [Not 24/7],,https://v2.siar.us/tatv/live.sdp/playlist.m3u8
 NOSUB,ID,The Indonesia Channel (1080p),,https://restreamer.indonusa.id:8443/d5f4ad43-1b5a-4b0f-8bef-5b37224ed221.m3u8
 NOSUB,ID,TV 9 Nusantara (720p),,https://5bf7b725107e5.streamlock.net/tv9/tv9/playlist.m3u8
 NOSUB,ID,TV Mu (720p) [Not 24/7],,https://e.siar.us/live/tvmu.m3u8
@@ -2442,6 +2472,7 @@ NOSUB,ID,TVRI World (1080p),,https://ott-balancer.tvri.go.id/live/eds/TVRIWorld/
 NOSUB,ID,TVRI Yogyakarta (720p),,https://ott-balancer.tvri.go.id/live/eds/Jogjakarta/hls/Jogjakarta.m3u8
 NOSUB,ID,U Channel,,https://srs.u-channel.tv/live/uchannel-tv.m3u8
 NOSUB,ID,UGTV (720p),,https://cdn.gunadarma.ac.id/streams/ugtv/ingestugtv.m3u8
+NOSUB,ID,USM TV (1080p),,https://play.fsa-stream.my.id/hls/siaran.m3u8
 NOSUB,SG,Discovery Channel Southeast Asia (720p),,http://antm.dynu.net:14285/rtp/232.84.1.47:8262
 NOSUB,AU,10 Bold (1080p),,https://dce3793146fef017.mediapackage.us-west-2.amazonaws.com/out/v1/55cdf73af7894775ba6de8f57482b66a/CMAF_HLS/index.m3u8
 NOSUB,AU,Al Jazeera,,https://i.mjh.nz/.r/al-jazeera.m3u8
@@ -2525,6 +2556,7 @@ NOSUB,IT,12 Tv Parma,,https://5929b138b139d.streamlock.net/12TVParma/livestream/
 NOSUB,CL,13 Cultura,,https://origin.dpsgo.com/ssai/event/GI-9cp_bT8KcerLpZwkuhw/master.m3u8
 NOSUB,CL,13 Realities (1080p),,https://origin.dpsgo.com/ssai/event/g7_JOM0ORki9SR5RKHe-Kw/master.m3u8
 NOSUB,CL,13 Teleseries,,https://origin.dpsgo.com/ssai/event/f4TrySe8SoiGF8Lu3EIq1g/master.m3u8
+NOSUB,FR,13eme Rue (1080p),,http://92.5.166.217:3000/direct/1295685361
 NOSUB,BY,1Mus,,http://hz1.teleport.cc/HLS/HD.m3u8
 NOSUB,IR,247 Box TV,,https://hls.247box.live/hls/stream.m3u8
 NOSUB,US,30A Georgia Hollywood Review (720p),,https://30a-tv.com/gh.m3u8
@@ -2559,10 +2591,8 @@ NOSUB,MX,Alcarria TV,,http://cls.alcarria.tv/live/alcarriatv-livestream.m3u8
 NOSUB,DO,Alegre TV RD (720p) [Not 24/7],,https://streamunoapp.com:3149/live/alegretvlive.m3u8
 NOSUB,HU,Alfold TV (1080p),,https://cloudfront41.lexanetwork.com:1344/relay01/livestream006.sdp/playlist.m3u8
 NOSUB,EG,Alhayat TV,,https://cdn3.wowza.com/5/OE5HREpIcEkySlNT/alhayat-live/ngrp:livestream_all/playlist.m3u8
-NOSUB,IT,Alma TV,,https://5f11919dca3bd.streamlock.net/almatv/almatv/playlist.m3u8
 NOSUB,GR,AlphaTV,,https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
 NOSUB,IN,Alright! TV (1080p),,https://d3c7vdfq3tyeyw.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/rusk_media/v1/channel/ruskmedia/germane.m3u8
-NOSUB,PY,Alt Media TV,,https://video.hostingcaaguazu.com:19360/altmedia/altmedia.m3u8
 NOSUB,IT,Alto Adige Tv,,https://5f204aff97bee.streamlock.net/AltoAdigeTV/livestream/playlist.m3u8
 NOSUB,TH,Amarin TV (576p),,https://live-us1.thaimomo.com/live-as/chamarin-3/playlist.m3u8
 NOSUB,IN,Amrita TV (720p),,https://ddash74r36xqp.cloudfront.net/master.m3u8
@@ -2576,6 +2606,7 @@ NOSUB,CA,Apna Punjab TV (Canada) (720p),,https://plus.gigabitcdn.net/live-stream
 NOSUB,LB,Arabica TV,,http://istream.binarywaves.com:8081/hls/arabica/playlist.m3u8
 NOSUB,KR,Arirang,,http://amdlive.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
 NOSUB,KR,Arirang TV (1080p),,http://amdlive-ch01.ctnd.com.edgesuite.net/arirang_1ch/smil:arirang_1ch.smil/playlist.m3u8
+NOSUB,KR,Arirang TV HD (1080p),,https://freem3u.xyz/api/live/play.m3u8?vid=111
 NOSUB,DE,arte (Germany) HD,,https://dash4.antik.sk/live/test_arte_avc_25p/playlist.m3u8
 NOSUB,MN,AsianBox,,https://cdn4.skygo.mn/live/disk1/AsianBOX/HLSv3-FTA/AsianBOX.m3u8
 NOSUB,IN,Asianet HD (1080p),,https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
@@ -2611,7 +2642,9 @@ NOSUB,DO,Bonches Latinos TV (720p),,https://5790d294af2dc.streamlock.net/latinos
 NOSUB,PL,BTB (1080p),,https://emisja.btb.j00r.us/iptv/session/1/hls.m3u8
 NOSUB,PL,BTB 2 (1080p),,https://emisja.btb.j00r.us/iptv/session/2/hls.m3u8
 NOSUB,PL,BTB HD (720p),,https://emisja.btb.j00r.us/iptv/session/1/live.m3u8
+NOSUB,UG,BTV (Uganda) (480p),,https://streamfi-alphadgtl1.zettawiseroutes.com:8181/hls/stream.m3u8
 NOSUB,PR,Buena TV (1080p),,https://59825a54e4454.streamlock.net:8443/papo351/papo351/playlist.m3u8
+NOSUB,BI,Buja TV (1080p),,https://cfatunwadigital.streamguys1.com/brilatv/brilatv/playlist.m3u8
 NOSUB,US,Buzzr (1080p),,http://23.237.104.106:8080/USA_BUZZR/index.m3u8
 NOSUB,FR,C Star (720p),,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/cstar/live.livx/playlist.m3u8
 NOSUB,MN,C1,,https://cdn4.skygo.mn/live/disk1/C1/HLSv3-FTA/C1.m3u8
@@ -2621,10 +2654,8 @@ NOSUB,CR,Canal 8,,http://mdstrm.com/live-stream-playlist/5a7b1e63a8da282c34d6544
 NOSUB,AR,Canal 9 Link (720p),,https://617c5175c970b.streamlock.net:4444/9linklivert/smil:9linkmultibr.smil/playlist.m3u8
 NOSUB,CL,Canal Chilote (720p),,https://videostream.chileservidores.com:8081/chiloe2/index.m3u8
 NOSUB,ES,Canal Extremadura,,https://d2ymuyhevki1a1.cloudfront.net/wct-ddd2992e-86fc-4611-a491-7f392259e9ba/continuous/9be76611-d2cd-474d-bf19-ef702ba31b02/index.m3u8
-NOSUB,CO,Canal Nets (720p) [Not 24/7],,https://movil.ejeserver.com/live/nets.m3u8
 NOSUB,DO,Canal RTVD 4,,https://cdn.protvradiostream.com/canal4rd-1/ngrp:canal4rd-1_all/playlist.m3u8
 NOSUB,CO,Canal Womtv (720p),,https://live.amelbatv.co:81/womtvlive/index.m3u8
-NOSUB,FR,Canal+ (1080p),,https://vavoorender-vuzs.onrender.com/manifest.m3u8?url=https://vavoo.to/vavoo-iptv/play/4177424223ffc540a587de
 NOSUB,IT,Canale 21,,https://ch21napoli-cdn.encoders.immergo.tv/master.m3u8
 NOSUB,IT,Canale 21 Extra,,https://ch21extra-cdn.encoders.immergo.tv/master.m3u8
 NOSUB,IT,Canale 5 HD (1080p),,https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/canale_5/live.livx/playlist.m3u8
@@ -2636,7 +2667,6 @@ NOSUB,CH,Carac 4 (1080p),,https://edge17.vedge.infomaniak.com/livecast/ik:compac
 NOSUB,CH,Carac 5 (1080p),,https://lfmmd.vedge.infomaniak.com/livecast/ik:carac5/manifest.m3u8
 NOSUB,AR,Caras TV (1080p),,https://unlimited1-us.dps.live/carastv/carastv.smil/playlist.m3u8
 NOSUB,AR,Catamarca TV (720p),,https://stream.arcast.com.ar/canal7catamarca/ngrp:canal7catamarca_all/playlist.m3u8?DVR=
-NOSUB,IN,CC NET (1080p),,https://live.skystream.in/live/ccnet7082/index.m3u8
 NOSUB,CN,CCTV-1 综合,,http://74.91.26.218:82/live/cctv1hd.m3u8
 NOSUB,CN,CCTV-11 戏曲,,http://74.91.26.218:82/live/cctv11hd.m3u8
 NOSUB,CN,CCTV-12 社会与法,,http://74.91.26.218:82/live/cctv12hd.m3u8
@@ -2656,6 +2686,7 @@ NOSUB,CN,China en Vivo (1080p),,https://fastlive.cctvplus.com/out/v1/e5288609a5e
 NOSUB,CN,China Travel (1080p),,https://fastlive.cctvplus.com/out/v1/ca6f9297b7314a63959435028af287fc/index.m3u8
 NOSUB,CN,Chine Merveille (1080p),,https://fastlive.cctvplus.com/out/v1/a0730029752d4af7b1e5cc03d4e9c361/index.m3u8
 NOSUB,BR,Chroma TV (480p),,https://5c483b9d1019c.streamlock.net/8054/8054/playlist.m3u8
+NOSUB,DO,Cibaena TV (720p),,https://streamunoapp.com:3958/live/cibaenatvlive.m3u8
 NOSUB,IN,Citi Channel Online (720p),,http://cloud.logichost.in:1935/live/citi/playlist.m3u8
 NOSUB,IN,City Channel HD (1080p),,https://live.skystream.in/live/citytv2924/index.m3u8
 NOSUB,RU,City Eden KinoDok [Not 24/7],,https://cityeden.catcast.tv/content/38354/index.m3u8
@@ -2691,7 +2722,6 @@ NOSUB,PY,Del Rey TV (1080p),,https://video.hostingcaaguazu.com:19360/delreytv/de
 NOSUB,LT,Delfi TV,,https://s1.dcdn.lt/live/televizija/playlist.m3u8
 NOSUB,DE,DELUXE MUSIC,,https://sdn-global-live-streaming-packager-cache.3qsdn.com/13456/13456_264_live.m3u8
 NOSUB,DE,DELUXE MUSIC DANCE BY KONTOR,,https://sdn-global-live-streaming-packager-cache.3qsdn.com/64733/64733_264_live.m3u8
-NOSUB,DE,DELUXE MUSIC RAP,,https://sdn-global-live-streaming-packager-cache.3qsdn.com/65183/65183_264_live.m3u8
 NOSUB,UY,Desde El Sur TV,,https://stmv.gmpro.top/surtv/surtv/playlist.m3u8
 NOSUB,IN,Desi Channel (1080p),,https://desichannel.kableone.com/desichannel/master.m3u8
 NOSUB,PL,Disco Polo Music (1080p),,http://185.227.34.179:8080/disco-polo-music/index.m3u8
@@ -2702,9 +2732,9 @@ NOSUB,IT,Discovery Channel (Italy) (1080p),,https://streaming.aurora.enhanced.li
 NOSUB,IT,Discovery Channel (Italy) HD (720p),,http://102.129.186.182:81/discovery/index.m3u8
 NOSUB,US,Discovery Channel (United States) (1080p),,http://23.237.104.27:8080/USA_DISCOVERY/index.m3u8
 NOSUB,US,Discovery Channel Middle East & Africa (720p),,http://85.237.89.159:3342/ar-s/Discovery-HD/index.m3u8
+NOSUB,US,Discovery World Brazil (720p) [Geo-blocked],,http://15.204.246.24:8080/DiscoveryWorldHD/index.m3u8
 NOSUB,IT,DMAX,,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/DMAX/CMAF/index.m3u8
 NOSUB,VN,Dong Nai TV 1 (1080p),,https://freem3u.xyz/api/live/play.m3u8?vid=53
-NOSUB,IT,Donna TV Ⓢ,,https://5f11919dca3bd.streamlock.net/donnatv/donnatv/playlist.m3u8
 NOSUB,IN,Drishya TV (576p),,https://live.skystream.in/live/drishya5060/index.m3u8
 NOSUB,IN,Drisya News Pala (576p),,https://live.skystream.in/live/DrisyaPala2924/index.m3u8
 NOSUB,IN,Drisya TV (576p),,https://live.skystream.in/live/drishyakarunagapally/index.m3u8
@@ -2715,6 +2745,7 @@ NOSUB,TR,Edessa TV (1080p),,https://canli.edessatv.com/hls/stream.m3u8
 NOSUB,HN,EDN TV (1080p) [Not 24/7],,https://60417ddeaf0d9.streamlock.net/edntv/videoedntv/playlist.m3u8
 NOSUB,MN,Education TV,,https://cdn4.skygo.mn/live/disk1/Education/HLSv3-FTA/Education.m3u8
 NOSUB,CL,El Canal Feliz (720p),,http://streaming.multicontenidos.cl:8081/live/canalfeliz/playlist.m3u8
+NOSUB,AR,El Trece,,https://livetrx01.vodgc.net/eltrecetv/index.m3u8
 NOSUB,LU,eldo.TV (1080p),,https://stream.eldo.lu/data/live/tele/eldotv/1080p.m3u8
 NOSUB,BR,ElyTV (360p),,https://stmv1.srvsite.com/ely/ely/playlist.m3u8
 NOSUB,CL,Emocion TV (720p),,https://v1.tustreaming.cl/emociontv/index.m3u8
@@ -2747,6 +2778,7 @@ NOSUB,RU,Friday! (576p),,http://31.148.5.241/kanal_16/index.m3u8
 NOSUB,IN,Friends TV (1080p),,https://server.playontv.in/friendstv/index.m3u8
 NOSUB,US,Fuse (1080p),,http://23.237.104.106:8080/USA_FUSE/index.m3u8
 NOSUB,IR,FX 2,,https://toonixhls.wns.live/hls/stream.m3u8
+NOSUB,US,FX Latin America (1080p),,http://15.204.246.24:8080/FXHD/index.m3u8
 NOSUB,CN,FZTV-3 Lifestyle Channel 生活频道,,http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
 NOSUB,DO,GalaxiATeVe (360p),,https://streaming.grupomediosdelnorte.com:19360/galaxiateve/galaxiateve.m3u8
 NOSUB,HU,Galaxy4 Ⓖ,,http://141.94.193.53:80/Galaxy4_HD/index.m3u8
@@ -2754,14 +2786,12 @@ NOSUB,US,Galxy TV (720p),,https://stream-us-east-1.getpublica.com/playlist.m3u8?
 NOSUB,US,Game Show Network (720p) [Not 24/7],,https://a-cdn.klowdtv.com/live2/gsn_720p/playlist.m3u8
 NOSUB,NL,Gametoon (720p),,https://webtvstream.bhtelecom.ba/gametoon.m3u8
 NOSUB,NL,Gametoon Polska,,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F3115121417365d361fa7f9
-NOSUB,IN,Gangaur TV (1080p),,https://pbgangaur.wiseplayout.com/Gangaur/master.m3u8
 NOSUB,EC,Gaviota TV [Not 24/7],,https://gaviotatv.streamseguro.com:3195/live/gaviotatvlive.m3u8
 NOSUB,DO,Gi Television (720p) [Not 24/7],,https://canal.gitelevisionserver.com/live/DIEEFIh506fL8huspvl0f0c2PZF3/index.m3u8
 NOSUB,IT,Giallo (1080p),,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/GIALLO/CMAF/index.m3u8
 NOSUB,HN,Girasol TV (1080i),,https://s.emisoras.tv:8081/girasoltv/index.m3u8
 NOSUB,CL,Girovisual (1080p),,https://live-evg8.tv360.bitel.com.pe/bitel/girovisualSRT-TRA/playlist.m3u8
 NOSUB,US,GlobalWorldTV (720p),,https://media.streambrothers.com:1936/8052/8052/playlist.m3u8
-NOSUB,IT,Gold Tv,,https://5f11919dca3bd.streamlock.net/goldtv/goldtv/playlist.m3u8
 NOSUB,TH,Good Idea TV (720p) [Not 24/7],,http://stream1.ai-net.net:1935/gtv1/_definst_/smil:gtv.smil/playlist.m3u8
 NOSUB,US,Great Entertainment Television (720p),,https://a-cdn.klowdtv.com/live2/greattv_720p/playlist.m3u8
 NOSUB,IN,GTC Punjabi (1080p),,https://cdn.ottlive.co.in/gtcpunjabi/index.m3u8
@@ -2776,10 +2806,13 @@ NOSUB,IT,HGTV – Home & Garden Tv,,https://streaming.aurora.enhanced.live/live/
 NOSUB,IN,Hi Dost! (720p),,https://cdn.pishow.tv/ott/live/224/master.m3u8
 NOSUB,LK,Hiru TV (360p) [Not 24/7],,https://tv.hiruhost.com:1936/8012/8012/playlist.m3u8
 NOSUB,GB,Hobby Maker,,https://lo3.gemporia.com/abrhobbymakerukgfx/smil:livestreamFullHD.smil/playlist.m3u8
+NOSUB,US,Hola! TV Latin America (1080p),,http://15.204.246.24:8080/HOLATVHD/index.m3u8
 NOSUB,US,HollyWire (720p),,https://bozztv.com/hwotta/playlist/playlist.m3u8
 NOSUB,US,Hollywire (720p),,https://di1slo8304ver.cloudfront.net/playlist.m3u8
 NOSUB,DO,HTV Live (1080p) [Not 24/7],,https://stream1.28tv.online/HTVLiveCanal52/index.m3u8
 NOSUB,VN,HTV2 (1080p),,https://freem3u.xyz/api/live/play.m3u8?vid=191
+NOSUB,VN,HTV3 (1080p),,https://freem3u.xyz/api/live/play.m3u8?vid=192
+NOSUB,VN,HTVC Plus (1080p),,https://freem3u.xyz/api/live/play.m3u8?vid=132
 NOSUB,PK,Hum TV (720p),,https://g4wlkwx8l23a-hls-live.5centscdn.com/HUM/271ddf829afeece44d8732757fba1a66.sdp/playlist_dvr.m3u8
 NOSUB,PK,Hum TV SD,,https://cdn4.mjunoon.tv:8087/streamtest/82M/chunks.m3u8
 NOSUB,UA,ICTV2,,http://cdnua05.hls.tv/919/hls/8743361621b245838bee193c9ec28322/4835/stream.m3u8
@@ -2795,6 +2828,7 @@ NOSUB,IQ,Iraq Future Ⓢ,,https://viewmedia7219.bozztv.com/wmedia/viewmedia100/w
 NOSUB,BS,Island Luck TV (720p),,https://cdn3.wowza.com/5/dFA0TmRpeFdNVXhT/NetUp/ILTV.stream/playlist.m3u8
 NOSUB,IT,Italia 2 (480p) [Geo-blocked],,https://59d7d6f47d7fc.streamlock.net/italia2/italia2/playlist.m3u8
 NOSUB,UA,ITV,,http://cdn10.live-tv.od.ua:8081/itvrv/abr/playlist.m3u8
+NOSUB,KH,iTV HD,,https://ip.pdtvhd.com/Khmer/streams/ITVHD.m3u8
 NOSUB,HU,Izaura TV (1080p),,http://88.212.7.14/live/izaura/index.m3u8
 NOSUB,HU,Izaura TV Ⓖ,,http://141.94.193.53:80/Izaura_TV_HD/index.m3u8
 NOSUB,IN,Jaihind TV (576p),,https://fta.ektv.in/live/700/master.m3u8
@@ -2829,10 +2863,10 @@ NOSUB,US,KMCT-TV 39.1,,https://wggstv16.ddns.net:9953/hls/KMCT1.m3u8
 NOSUB,US,KNino (1080p),,https://ats-edge-iqui-1.live.clarovtrcdn.vtrplay.com/kninohdchi/vxfmt=dp/playlist.m3u8?device_profile=STB_HLS_VCAS_LIVE_HD
 NOSUB,HU,Komáromi Televízió,,https://cloudfront44.lexanetwork.com:1344/relay01/HDE017.sdp/playlist.m3u8
 NOSUB,GR,Kontra,,https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
-NOSUB,KW,KTV 2 (1080p),,https://kwtktv2ta.cdn.mangomolo.com/ktv2/smil:ktv2.stream.smil/chunklist.m3u8
 NOSUB,IQ,Kurdsat (1080p),,https://hlspackager.akamaized.net/live/DB/KURDSAT_HD/HLS/KURDSAT_HD.m3u8
 NOSUB,FI,Kutonen,,https://live-fi.tvkaista.net/kutonen/live.m3u8?src=freetv
 NOSUB,NL,L1 Ⓢ,,http://d34pj260kw1xmk.cloudfront.net/live/l1/tv/index.m3u8
+NOSUB,ES,La 2 (Canarias),,https://ztnr.rtve.es/ztnr/5468585.m3u8
 NOSUB,ES,La 8 Mediterráneo,,https://newscript.gestec-video.com/hls/8TVEVENTOS.m3u8
 NOSUB,CL,La Melinkana TV (720p),,https://v1.tustreaming.cl/melinkana/index.m3u8
 NOSUB,CL,La Nuestra (1080p),,https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/ln/ln.smil/playlist.m3u8
@@ -2848,6 +2882,7 @@ NOSUB,HR,Libertas TV,,https://stream.libertas.tv/memfs/6767a62d-34ce-4756-8df5-0
 NOSUB,LT,Lietuvos Rytas TV (1080p),,https://live.lietuvosryto.tv/live/hls/eteris.m3u8
 NOSUB,HU,Life TV (Hungary),,http://88.212.7.14/live/lifetv/index.m3u8
 NOSUB,US,Lifetime Latin America (1080p),,http://138.121.15.230:9002/LIFETIME/index.m3u8
+NOSUB,US,Lifetime Latin America Brazil (720p),,http://170.83.16.50/LIFETIME/index.m3u8
 NOSUB,US,Lifetime Latin America Mexico (1080p),,https://streaming.onnethn.com/LIFETIME/index.m3u8
 NOSUB,FI,Liv,,https://live-fi.tvkaista.net/liv/live.m3u8?src=freetv
 NOSUB,FI,Liv (720p),,https://live-fi.tvkaista.net/liv/live.m3u8?hd=true
@@ -2856,7 +2891,6 @@ NOSUB,MK,Love TV,,https://stream.nasatv.com.mk/lovetv/hls/lovetv_live.m3u8
 NOSUB,LT,LRT Lituanica,,https://stream-live.lrt.lt/lituanica/master.m3u8
 NOSUB,LV,LTV7 (1080p),,http://lsm.eu.cdns-redge.media/livehls/o2/lsm-live/live/ltv7_pasaule/live.livx/playlist.m3u8
 NOSUB,HU,M2 (Hungary) (1080p),,http://88.212.7.14/live/m2_hun/index.m3u8
-NOSUB,BD,M3U World 4K (1080p),,https://m3uworld4k.paid4k.workers.dev/index.m3u8
 NOSUB,FR,M6 HD (1080p),,http://99.27.51.147:8080/M6/index.m3u8
 NOSUB,FR,M6 SD (1080p),,https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/m6_fr/live.livx/playlist.m3u8
 NOSUB,NL,Magic PowerRadio (288p) [Not 24/7],,https://server-23.stream-server.nl:1936/Magic-PowerRadio/Magic-PowerRadio/playlist.m3u8
@@ -2912,6 +2946,7 @@ NOSUB,IN,MTV (India) International (576p),,https://yupp-music.keralive.workers.d
 NOSUB,JP,MTV (Japan),,http://103.255.250.188:5002/cs18.m3u8?channel=zhongying&gid=cs18&token=guoziyun
 NOSUB,NL,MTV (Netherlands),,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F8342374230cdd9e7b7646
 NOSUB,US,MTV (United States) (1080p),,http://23.237.104.106:8080/USA_MTV/index.m3u8
+NOSUB,US,MTV Latin America (1080p),,http://15.204.246.24:8080/MTVHD/index.m3u8
 NOSUB,US,Music Channel,,http://media.boni-records.com/index.m3u8
 NOSUB,MM,MWD Variety (720p) [Not 24/7],,http://203.81.84.130/hls/mwd_variety/index.m3u8
 NOSUB,UZ,MY5 (576p),,https://stream8.cinerama.uz/1217/tracks-v1a1/playlist.m3u8
@@ -2933,10 +2968,12 @@ NOSUB,NL,NH (1080p),,https://takeoff.jetstre.am/?account=nhnieuws&file=live&outp
 NOSUB,NL,NH Nieuws,,https://rrr.sz.xlcdn.com/?account=nhnieuws&file=live&type=live&service=wowza&protocol=https&output=playlist.m3u8
 NOSUB,JP,NHK World Premium (720p),,https://media-tyo.hls.nhkworld.jp/hls/wp/live/master.m3u8
 NOSUB,JP,NHK World-Japan (1080p),,https://cdn.pishow.tv/ott/live/455/master.m3u8
+NOSUB,JP,NHK World-Japan HD (1080p),,https://freem3u.xyz/api/live/play.m3u8?vid=106
 NOSUB,KR,NHTV (720p),,http://nonghyup.flive.skcdn.com/nonghyup/_definst_/nhlive/playlist.m3u8
 NOSUB,LA,Ning TV (720p),,https://livefta.malimarcdn.com/ftaedge00/ningtv.sdp/playlist.m3u8
 NOSUB,DO,Nitida TV (720p) [Not 24/7],,https://vs20.live.opencaster.com/bznudxxdtppv/index.m3u8
 NOSUB,DE,Nitro,,https://dash4.antik.sk/live/test_rtl_nitro_tizen/playlist.m3u8
+NOSUB,IN,NM Media Channel HD (1080p) [Not 24/7],,https://live.skystream.in/live/newmedia2924/index.m3u8
 NOSUB,VE,Nortena Tv (1080p),,https://vs20.live.opencaster.com/nortena933fm_00010364/index.m3u8
 NOSUB,IT,Nove,,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/NOVE/CMAF/index.m3u8
 NOSUB,TR,NOW (720p),,https://uycyyuuzyh.turknet.ercdn.net/nphindgytw/nowtv/nowtv_720p.m3u8
@@ -2963,11 +3000,9 @@ NOSUB,BR,NTV (Brazil) (720p),,https://cdn.livespanel.com/nossatv/nossatv/playlis
 NOSUB,AE,NTV UAE HD (720p),,https://stream.logichost.in/NTV/live/chunklist_w833817414.m3u8
 NOSUB,ZA,NuView TV (360p),,https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_002/Stream/playlist.m3u8
 NOSUB,FI,När-TV Ⓢ,,https://streaming.nartv.fi/live/ngrp:NAR_TV.stream_all/playlist.m3u8
-NOSUB,PY,Oasis TV (Paraguay) (720p),,https://video.hostingcaaguazu.com:19360/oasistv/oasistv.m3u8
 NOSUB,US,Olelo 55 (720p),,https://cdn3.wowza.com/5/V2Y2VmhqMEFDTUkx/olelo/G0125_013/playlist.m3u8
 NOSUB,IN,Oli TV (India) (1080p),,https://hlslive.olidigital.in/olitv/olitv/index.m3u8
 NOSUB,US,Omid e Iran TV,,https://oitnhls.wns.live/hls/stream.m3u8
-NOSUB,ES,Onda 15 TV (224p),,https://cloudvideo.servers10.com:8081/8034/index.m3u8
 NOSUB,ES,Onda Valencia TV (720p),,https://cloudvideo.servers10.com:8081/8116/index.m3u8
 NOSUB,MT,One,,https://2-fss-1.streamhoster.com/pl_148/201830-1293592-1/playlist.m3u8
 NOSUB,GR,One Channel,,https://onechannel.siliconweb.com/one/stream/chunks_dvr.m3u8
@@ -2984,6 +3019,7 @@ NOSUB,IR,OXIR TV,,https://hls.oxir.live/hls/stream.m3u8
 NOSUB,HU,Oxygen Music,,https://oxygenmusic.hu:2443/hls/oxygenmusic.m3u8
 NOSUB,PE,Panamericana TV,,http://45.171.108.253:8888/PANAMERICANA/index.m3u8
 NOSUB,IN,Pasand TV (576p),,https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8
+NOSUB,US,Pasiones Latin America (1080p),,http://15.204.246.24:8080/PasionesHD/index.m3u8
 NOSUB,US,Pasiones Latin America HD (1080p),,https://cdnbarinas.tvzamora.com/pasiones/index.m3u8
 NOSUB,US,PBC Tapesh TV (720p),,https://iptv.tapesh.tv/tapesh/playlist.m3u8
 NOSUB,IN,Pear TV (576p),,https://fta.ektv.in/live/695/master.m3u8
@@ -3020,7 +3056,6 @@ NOSUB,IT,Radio Italia Trend,,https://radioitalia-samsungitaly.amagi.tv/playlist.
 NOSUB,IT,Radio KISS KISS TV,,https://kk.fluid.stream/KKMulti/smil:KissKissTV.smil/playlist.m3u8
 NOSUB,IT,Radio m2o Tv,,https://4c4b867c89244861ac216426883d1ad0.msvdn.net/live/S62628868/uhdWBlkC1AoO/playlist.m3u8
 NOSUB,MD,Radio Moldova Tineret (1080p),,https://radiolive.trm.md:8001/hls_rmt/tineret.m3u8
-NOSUB,HN,Radio Omega TV (720p) [Not 24/7],,https://5caf24a595d94.streamlock.net:1937/8142/8142/playlist.m3u8
 NOSUB,BO,Radio Universitaria San Andres (720p),,https://edge.enhdtv.com/8054/index.m3u8
 NOSUB,AR,Radio Yguazu TV (480p),,https://live.enhdtv.com:8081/radioiguazutv/index.m3u8
 NOSUB,IT,RadioItaliaTV,,https://radioitaliatv.akamaized.net/hls/live/2093117/RadioitaliaTV/master.m3u8
@@ -3055,7 +3090,6 @@ NOSUB,IN,Rupasi Bangla (720p),,https://cdn.pishow.tv/ott/live/1039/master.m3u8
 NOSUB,SO,Saab TV Ⓢ,,https://cd198.anystream.uk:9092/iqapp/s03btv/playlist.m3u8
 NOSUB,IN,SADA TV (1080p) [Not 24/7],,http://cdn12.henico.net:8080/live/sadatv/index.m3u8
 NOSUB,NL,Salto 1 (720p),,https://d11lnfpmek70tc.cloudfront.net/nlpo/clr-nlpo/2103d417/index.m3u8
-NOSUB,GR,Samiaki TV,,http://live.cast-control.eu:1935/samiaki/samiaki/playlist.m3u8
 NOSUB,IN,Sana TV (1080p),,https://vglivessai.akamaized.net/us/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6d9e864-ec16-410a-804d-ccf8f720bfaa/index.m3u8
 NOSUB,GT,SAS TV (720p),,https://cdn.streamhispanatv.net:3390/live/sastvgtlive.m3u8
 NOSUB,SA,SBC Saudi Arabia,,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-sbc/90e09c0c28db26435799b4a14892a167/index.m3u8
@@ -3082,7 +3116,6 @@ NOSUB,SO,Somali National TV Ⓢ,,https://cd198.anystream.uk:9092/iqapp/s4ne/play
 NOSUB,UA,Sonce,,https://ext.cdn.nashnet.tv/228.0.0.165/index.m3u8
 NOSUB,IN,Sony Aath (1080p),,http://27.124.71.27/Sony_Aath/index.m3u8
 NOSUB,IN,Sony Entertainment Television HD (1080p),,http://38.96.178.205/SONYHD/index.m3u8
-NOSUB,MD,Sor TV,,http://188.237.212.16:8888/live/cameraFeed.m3u8
 NOSUB,HU,Sorozatklub,,http://88.212.7.14/live/sorozatklub_atk/index.m3u8
 NOSUB,IN,South Vision (1080p),,https://live.skystream.in/live/southvsnklm/index.m3u8
 NOSUB,MN,Soyon Geegerulch,,https://cdn4.skygo.mn/live/disk1/SoyonGegeeruulegch/HLSv3-FTA/SoyonGegeeruulegch.m3u8
@@ -3105,7 +3138,9 @@ NOSUB,UK,StarPlus (576p),,https://d1rc86nwwc9fag.cloudfront.net/260723/starplusu
 NOSUB,IN,Studio Yuva (576p),,https://d2gvyg6lvauoko.cloudfront.net/230226/studioyuva/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
 NOSUB,BR,STZ TV (1080p),,https://cdn.live.br1.jmvstream.com/webtv/AVJ-12952/playlist/playlist.m3u8
 NOSUB,RU,Subbota! (1080p),,https://bl.rutube.ru/livestream/310744c10a5809da38aa445c952976da/index.m3u8?e=2066519758&s=dmUf6BUQzDBTwtQOseAfog&scheme=https
+NOSUB,IN,Subin TV (1080p),,https://stream.galaxyott.live/live/subintv/index.m3u8
 NOSUB,SE,Sundskanalen,,https://stream.sundskanalen.se/live/view/index.m3u8
+NOSUB,CR,Super Cable,,http://191.102.39.254:5000/live/5up3r5/playlist.m3u8
 NOSUB,DO,Super7FM,,https://stream.haislin.com/super7fm/index.m3u8
 NOSUB,NG,Superscreen TV,,https://video1.getstreamhosting.com:1936/8398/8398/playlist.m3u8
 NOSUB,IN,Suriya TV (1080p),,https://stream.ottlive.co.in/suryatvtamil/index.m3u8
@@ -3119,6 +3154,7 @@ NOSUB,IN,Tarang TV (720p),,https://livetv.tarangplus.in/tarangtv-origin/live/pla
 NOSUB,US,Tele Boston (480p),,https://tv2.fastcast4u.com:3238/live/radiotelebostonlive.m3u8
 NOSUB,UA,Telekanal RAI,,https://stream.rai.ua/rai/stream.m3u8
 NOSUB,CR,TeleMas (720p) [Not 24/7],,https://acceso.mediosdecostarica.com:3192/hybrid/play.m3u8
+NOSUB,DO,Telemax (Dominican Republic) (1080p) [Not 24/7],,https://edge.essastream.com/telemax/tracks-v1a1/mono.m3u8
 NOSUB,US,TeleMIX (720p),,https://haititivi.com/haiti/telemix1/index.m3u8
 NOSUB,US,Telemundo Corpus Christi (720p),,https://content.uplynk.com/channel/b6a96ed39d694ae1b738faa98cf7dd3f.m3u8
 NOSUB,MX,Teleplay Sureste (720p),,https://player.tvstream.mx/livestream/teleplay/livehd/playlist.m3u8
@@ -3137,7 +3173,6 @@ NOSUB,SA,Thikrayat,,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-thikrayat
 NOSUB,BG,This is Bulgaria HD (1080p),,https://streamer103.neterra.tv/thisisbulgaria/live.m3u8
 NOSUB,US,Tin TV (720p),,https://tulixcdn.akamaized.net/tintv6/tintv/tintv/playlist.m3u8
 NOSUB,RU,TNT (Russia) (576p),,http://31.148.5.241/kanal_19/index.m3u8
-NOSUB,CM,TR24 Television (720p),,https://stream.it-innov.com/tr24/index.m3u8
 NOSUB,UK,Trace UK (1080p),,https://d2l4tng0wskzvn.cloudfront.net/Trace_GB.m3u8
 NOSUB,FR,Trace Urban (Australia) (1080p),,https://lightning-traceurban-samsungau.amagi.tv/playlist.m3u8
 NOSUB,IT,Travel TV,,https://5a1178b42cc03.streamlock.net/travel/travel/playlist.m3u8
@@ -3152,15 +3187,16 @@ NOSUB,DO,TV Canal Sur (720p) [Not 24/7],,https://streamtvs.tvcanalsur.com.do/hls
 NOSUB,HN,TV Centro 27.2 HD (720p),,https://cloud2.streaminglivehd.com:1936/8004/8004/playlist.m3u8
 NOSUB,BR,TV Curuca (360p),,https://stmv1.srvif.com/tvcurucasp/tvcurucasp/playlist.m3u8
 NOSUB,CO,TV Golfo Uraba,,https://stmv7.voxtvhd.com.br/golfo/golfo/playlist.m3u8
-NOSUB,BR,TV GRANDE NATAL HDTV BRASIL (1080p),,http://tvgrandenatalhd.duckdns.org:8080/hls/live.m3u8
 NOSUB,IR,TV ITN,,https://itnhls.wns.live/hls/stream.m3u8
 NOSUB,BR,TV Mega Brejo HD (1080i),,https://video11.logicahost.com.br/megabrejo/megabrejo/playlist.m3u8
 NOSUB,FR,TV Mulhouse,,http://194.163.157.137:8080/hls/radiomulhouse.m3u8
 NOSUB,HR,TV Nova (720p),,https://stream.agatin.hr:3727/live/tvnovalive.m3u8
 NOSUB,HU,TV Paprika Ⓖ,,http://141.94.193.53:80/TV_Paprika_HD/index.m3u8
 NOSUB,GE,TV Pirveli,,http://nue01-edge01.itdc.ge/pirvelitv/mpegts
+NOSUB,NP,TV Today Janakpur,,https://tvtoday.rpmc.com.np/hls/bipashatech/1_2/index.m3u8
 NOSUB,BR,TV Vicosa (480p),,http://wz4.dnip.com.br/fratevitv/fratevitv.sdp/playlist.m3u8
 NOSUB,BR,TV Zoom (720p),,https://cdn.jmvstream.com/w/LVW-9730/LVW9730_LmUwslM8jt/playlist.m3u8
+NOSUB,CL,TV+,,https://jireh-8-hls-video-us-isp.dps.live/hls-video/ey6283je82983je9823je8jowowiekldk9838274/tvmas/tvmas.smil/playlist.m3u8
 NOSUB,BR,TV+Pet,,https://stmv5.samcast.com.br/tvmaispet6354/tvmaispet6354/playlist.m3u8
 NOSUB,RU,TV-3 (576p),,http://31.148.5.241/kanal_15/index.m3u8
 NOSUB,BG,TV1,,https://tv1.cloudcdn.bg/temp/livestream.m3u8
@@ -3170,6 +3206,7 @@ NOSUB,MN,TV8 HD,,https://cdn4.skygo.mn/live/disk1/TV8HD/HLSv3-FTA/TV8HD.m3u8
 NOSUB,MN,TV9,,https://cdn4.skygo.mn/live/disk1/TV9HD/HLSv3-FTA/TV9HD.m3u8
 NOSUB,TW,TVBS-Asia (1080p),,http://38.64.72.148/hls/modn/list/4005/playlist.m3u8
 NOSUB,SX,TVCARiB Latino (720p) [Not 24/7],,https://cdn.mycloudstream.io/hls/live/broadcast/xn44vdc5/index.m3u8
+NOSUB,ME,TVCG MNE,,https://rtcg-live-open.morescreens.com/RTCG_1_004/playlist.m3u8
 NOSUB,BR,TVE RS,,http://streaming.procergs.com.br:1935/tve/stve/playlist.m3u8
 NOSUB,PL,TVK SMNT (1080p),,https://tvk.smnt.pl/memfs/cf3a66ef-133a-4579-86da-5995ab23ae2a.m3u8
 NOSUB,PL,TVK Stella (576p),,https://stream.tvkstella.pl/stella/stella.m3u8
@@ -3206,6 +3243,7 @@ NOSUB,LA,Vati Lao (720p),,https://livefta.malimarcdn.com/ftaedge00/vatilaotv.str
 NOSUB,MX,VB Media TV (1080p),,https://capomo01-enitv.eninetworks.com/locales_vbmedia_publico/index.m3u8
 NOSUB,VE,Ve Plus (720p),,http://186.148.196.100:8000/play/a01d
 NOSUB,IN,Vendhar TV (576p),,https://fta.ektv.in/live/223/master.m3u8
+NOSUB,GR,Vergina TV (1080p),,https://verginanews.gr:8443/hls_live/stream1.m3u8
 NOSUB,PL,Viasat Explore Classic (720p),,https://da9c49fa.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/UmFrdXRlblRWLXBsX1ZpYXNhdEV4cGxvcmVfSExT/playlist.m3u8
 NOSUB,LV,Vidusdaugavas Televīzija,,https://straume.vdtv.lv/vdtv2/index.m3u8
 NOSUB,DO,Vision NDV (720p) [Not 24/7],,https://soportedvb.click:3891/live/visionndvlive.m3u8
@@ -3215,7 +3253,6 @@ NOSUB,FR,W9 (1080p),,https://r.eu.cdn-redge.media/livehls/oeu/mt/live/w9_fr/live
 NOSUB,EG,Watan TV,,https://rp.tactivemedia.com/watantv_source/live/playlist.m3u8
 NOSUB,IN,Wayanad Vision Movies (720p),,https://online.wayanadvision.in/hls/wvmovies.m3u8
 NOSUB,IN,Wayanad Vision Plus (720p),,https://online.wayanadvision.in/hls/streaming1.m3u8
-NOSUB,TH,World Entertainment TV 42,,http://3bb.engatetv.com:25461/hstn/line/147
 NOSUB,US,WWON-TV Channel 48,,https://tv2.fastcast4u.com:3943/stream/play.m3u8
 NOSUB,ES,XPTV2 (720p),,https://janus.xpbroadcasting.com:8443/hls/xptv2.m3u8
 NOSUB,US,YTA TV (720p),,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=16767
@@ -3290,7 +3327,6 @@ NOSUB,FR,Africa 24 Sport (1080p),,https://africa24.vedge.infomaniak.com/livecast
 NOSUB,IQ,Al Iraqia Sport (720p),,https://imn-live.esite-lab.com/hls/iraqia-sports-1.m3u8
 NOSUB,AE,Al Wousta,,https://svs.itworkscdn.net/alwoustalive/alwoustatv.smil/playlist.m3u8
 NOSUB,RO,AntenaPlay Events (576p) [Not 24/7],,https://live77cdn2.antenaplay.ro/live2_sdi03/live2_sdi03_3000k.m3u8
-NOSUB,RO,AntenaSport,,https://stream1.antenaplay.ro/as/AS.ro/chunklist.m3u8
 NOSUB,SK,Arena Sport 1,,http://88.212.15.50/live/test_arenasport/playlist.m3u8
 NOSUB,HU,Arena4,,http://88.212.7.14/live/arena4/index.m3u8
 NOSUB,VE,AS3 Sport TV (1080p),,https://streamtv.as3sport.online:3394/hybrid/play.m3u8
@@ -3309,12 +3345,11 @@ NOSUB,PE,Bicolor+ Premium 3 (720p),,https://live-evg10.tv360.bitel.com.pe/bitel/
 NOSUB,PE,Bicolor+ Premium [Geo-blocked],,https://live-evg10.tv360.bitel.com.pe/bitel/bicolorpremium_abr/bitel/bicolorpremium_720p/chunks.m3u8
 NOSUB,US,Billiard TV (1080p) [Geo-blocked],,https://pb-wm04vonaerv0k.akamaized.net/billi.m3u8
 NOSUB,AR,Canal Showsport (720p),,https://livestream.lumpentv.com.ar/hls/lumpen.m3u8
-NOSUB,AT,Canal+ Golf,,https://bygeremixd.alwaysdata.net/huhu/huhusito.php?id=126394448
 NOSUB,CN,CCTV-17 农业农村,,http://74.91.26.218:82/live/cctv17hd.m3u8
 NOSUB,CN,CCTV-Billiards (1080p),,http://38.75.136.137:98/gslb/dsdqpub/ystq.m3u8?auth=testpub
 NOSUB,CN,CCTV-Golf & Tennis (1080p),,http://38.75.136.137:98/gslb/dsdqpub/gefwq.m3u8?auth=testpub
 NOSUB,CN,CCTV-Storm Football (1080p),,http://38.75.136.137:98/gslb/dsdqpub/fyzq.m3u8?auth=testpub
-NOSUB,DO,Colimdo TV (720p),,https://cnn.livestreaminggroup.info:3132/live/colimdotvlive.m3u8
+NOSUB,DO,Colimdo TV (1080p),,https://edge.livestreaminggroup.info/colimdotvlive/index.m3u8
 NOSUB,CL,CRTV (Chile) (720p),,https://stmv2.voxtvhd.com.br/crtvchile/crtvchile/playlist.m3u8
 NOSUB,CM,CRTV Sports and Entertainment SD (360p),,https://live1.acangroup.org:1929/publiclive/crtv_sport/playlist.m3u8
 NOSUB,CZ,CT Sport (720p),,http://88.212.15.50/live/test_ctsport_25p/playlist.m3u8
@@ -3338,9 +3373,9 @@ NOSUB,FR,Eurosport 2 Germany,,http://46.244.99.71:8181/stream/74/index.m3u8
 NOSUB,FR,Eurosport 2 Hungary,,http://88.212.7.14/live/esp2_hun/index.m3u8
 NOSUB,FR,Eurosport 2 Romania,,http://89.44.231.73:7000/eurosport2
 NOSUB,FR,Eurosport 2 Russia (1080p),,https://s7.iptv-24.net/1452/playlist.m3u8
+NOSUB,PL,Eurosport 3 Polska (1080p),,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F5121596371c5191ed9b35
 NOSUB,PL,Eurosport 4 Polska (1080p),,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F2896573317d9d69e0e2d72
 NOSUB,CZ,Eurosport 4K Czechia,,http://88.212.15.50/live/esp_4k_atk/playlist.m3u8
-NOSUB,IE,F1 Channel,,https://zzytv.ddns.net/stream/US-FORMULA-1-ENG.ts
 NOSUB,NL,Fast&FunBox,,https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 NOSUB,TR,FB TV (720p),,http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 NOSUB,NL,FightBox (720p),,https://webtvstream.bhtelecom.ba/fightbox.m3u8
@@ -3359,6 +3394,7 @@ NOSUB,CA,Game+ (720p),,https://a-cdn.klowdtv.com/live2/fntsy_720p/playlist.m3u8
 NOSUB,FR,Golf + (1080p) [Geo-blocked],,http://tv.streambox.fr/live/testlivestream/testlivestream/49.m3u8
 NOSUB,CZ,Golf Channel (Czech Republic),,https://dash4.antik.sk/live/test_golf_channel/playlist.m3u8
 NOSUB,US,Golf Channel (United States) (576p),,https://tvsen6.aynaott.com/golfchannel/index.m3u8
+NOSUB,US,Golf Channel Latin America (1080p),,http://15.204.246.24:8080/GolfChannelHD/index.m3u8
 NOSUB,CA,Hard Knocks (1080p) [Not 24/7],,https://d3uyzhwvmemdyf.cloudfront.net/v1/master/9d062541f2ff39b5c0f48b743c6411d25f62fc25/HardKnocks-PLEX/121.m3u8
 NOSUB,US,HBCU-GO Sports (720p),,https://a-cdn.klowdtv.com/live3/hbcugo_720p/playlist.m3u8
 NOSUB,UK,Horse & Country TV (1080p),,https://hnc-free-viewlift.amagi.tv/HNC_AUSTRALIA.m3u8
@@ -3419,7 +3455,6 @@ NOSUB,US,Right Now TV (720p),,https://a-cdn.klowdtv.com/live2/rightnowtv_720p/pl
 NOSUB,GE,Setanta Sports 3 (1080p),,http://85.117.61.84/setanta3/index.m3u8
 NOSUB,GE,Setanta Sports+ Georgia (1080p),,http://85.117.61.84/setanta2/index.m3u8
 NOSUB,IT,Sky Sport F1 (Italy),,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F22890389722acc4573933d
-NOSUB,UK,Sky Sports Football,,https://zzytv.ddns.net/stream/Sky-Sports-Football-HD.ts
 NOSUB,US,Slopes TV (720p),,https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2241
 NOSUB,RS,SOS Kanal Plus (1080p),,https://edge-rs-04.maksnet.tv/soskanalplus/soskanalplus.stream/playlist.m3u8
 NOSUB,HU,Spiler 1,,http://88.212.7.14/live/spiler1/index.m3u8
@@ -3447,6 +3482,7 @@ NOSUB,US,Swerve Sports (720p),,https://a-cdn.klowdtv.com/live3/swervewomenssport
 NOSUB,TH,T Sports 7 (240p),,https://live-us1.thaimomo.com/live-as/chtsport-1/playlist.m3u8
 NOSUB,UK,talkSPORT (1080p),,https://af7a8b4e.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfdGFsa1NQT1JUX0hMUw/playlist.m3u8
 NOSUB,US,Tennis Channel 2 (1080p),,https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
+NOSUB,TR,Tivibu Spor (1080p),,https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/tivibusporhd.m3u8
 NOSUB,TR,TJK TV (1080p),,https://tjktv-live.tjk.org/tjktv.m3u8
 NOSUB,CL,TNT Sports Premium ArgentinaHD (1080p),,http://181.78.79.131:8000/play/a0q9
 NOSUB,DO,Tour Spot TV (1280p) [Not 24/7],,https://fox.hostlagarto.com:8081/toursporttv/playlist.m3u8
@@ -3457,6 +3493,7 @@ NOSUB,FR,Trace Sport Stars SD,,https://channels.trace.plus/Traceprod/TRACE_SPORT
 NOSUB,FR,Trace Sports Stars (1080p),,https://trace-sportstars-samsungnz.amagi.tv/playlist.m3u8
 NOSUB,CL,Turf Movil (720p),,https://tvturf4.janus.cl/playlist/stream.m3u8?d=w&id=
 NOSUB,TM,Turkmenistan Sport (406p) [Not 24/7],,https://alpha.tv.online.tm/hls/ch004.m3u8
+NOSUB,PL,TVP Sport (720p),,http://91.226.96.110:5555/tvpsport/index.m3u8
 NOSUB,RO,TVR Sport (1440p),,https://tvr-sport.lg.mncdn.com/tvrsport/smil:tvrsport.smil/playlist.m3u8
 NOSUB,US,TVS Bowling Network (720p),,https://rpn.bozztv.com/gusa/gusa-tvsbowling/index.m3u8
 NOSUB,US,TVS Boxing (360p),,https://rpn.bozztv.com/gusa/gusa-tvsboxing/index.m3u8
@@ -3468,7 +3505,6 @@ NOSUB,US,TVS Women Sports (720p),,https://rpn.bozztv.com/gusa/gusa-tvswsn/index.
 NOSUB,RU,viju+ Sport (1080p),,https://stream8.cinerama.uz/1229/tracks-v1a1/mono.m3u8
 NOSUB,ES,Vinx TV (1080p),,https://live.enfoque.media:5443/live/streams/vinxtv.m3u8
 NOSUB,RU,Volleyball (1080p),,https://fonbet.mediacdn.ru/live/volleyball/playlist.m3u8
-NOSUB,PR,WAPA-TV 4.2 (720p) [Not 24/7],,https://wapa.hostless.app/WAPA-TV-4-2.m3u8
 NOSUB,ZA,WildEarth (1080p),,https://dqga3jatxofgx.cloudfront.net/WildEarth.m3u8
 NOSUB,CO,Win Sports (1080p),,http://138.121.15.230:9002/WIN-SPORT/index.m3u8
 NOSUB,DE,World of Freesports (1080p),,https://mainstreammedia-worldoffreesportsintl-rakuten.amagi.tv/playlist.m3u8
@@ -3479,9 +3515,9 @@ NOSUB,US,Yahoo! Sports Network (1080p),,https://d7vulbd7rxo7j.cloudfront.net/Yah
 NOSUB,BY,Беларусь 5,,https://edge55.dc.beltelecom.by/ngtrk/smil:belarus5.smil/playlist.m3u8
 NOSUB,MY,Berita RTM (1080p),,https://d25tgymtnqzu8s.cloudfront.net/smil:berita/playlist.m3u8?id=5
 NOSUB,ID,BTV (Indonesia) (1080p),,https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
-NOSUB,ID,Metro TV (Indonesia),,https://edge.medcom.id/live-edge/smil:metro.smil/playlist.m3u8
 NOSUB,ID,Suara Surabaya Visual Radio (720p),,https://ssfm.siar.us/ssfm/live/playlist.m3u8
 NOSUB,SG,CNA (Singapore) (1080p) [Geo-blocked],,https://d2e1asnsl7br7b.cloudfront.net/7782e205e72f43aeb4a48ec97f66ebbe/index.m3u8
+NOSUB,SG,CNA International (1080p),,https://freem3u.xyz/api/live/play.m3u8?vid=112
 NOSUB,AU,ABC Business in 90 Seconds,,https://c.mjh.nz/business_in_90_seconds
 NOSUB,AU,ABC News in 90 Seconds,,https://c.mjh.nz/news_in_90_seconds
 NOSUB,AU,ABC Weather in 90 Seconds,,https://c.mjh.nz/weather_in_90_seconds
@@ -3501,8 +3537,8 @@ NOSUB,BR,BM&C News (720p),PT,https://jmp2.uk/plu-666c9c60a7efd40008f552f0.m3u8
 NOSUB,GR,ERT News HD (1080p),EL,https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
 NOSUB,US,Estrella News (1080p),CC-SPA,https://estrella-news-oando.amagi.tv/playlist.m3u8
 NOSUB,US,Estrella News (1080p),SPA,https://estrellanews-samsung-us.amagi.tv/playlist.m3u8
-NOSUB,US,Estrella News (1080p),CC-SPA,https://estrellanews-plex.amagi.tv/playlist.m3u8
 NOSUB,US,Estrella News (1080p),CC-SPA,https://estrellanews-roku.amagi.tv/playlist.m3u8
+NOSUB,US,Estrella News (1080p),CC-SPA,https://estrellanews-plex.amagi.tv/playlist.m3u8
 NOSUB,US,Estrella News (1080p),CC-SPA,https://estrellanews-xumo.amagi.tv/playlist.m3u8
 NOSUB,US,Estrella News (720p),ES,https://jmp2.uk/plu-60492e6d7f3f560007ab0f62.m3u8
 NOSUB,FR,Euronews Portuguese (720p),PT,https://jmp2.uk/plu-619e6614c9d9650007a2b171.m3u8
@@ -3525,10 +3561,10 @@ NOSUB,PK,365 News,,https://cdn4.mjunoon.tv:8087/streamtest/140M/chunks.m3u8
 NOSUB,IN,4TV News (576p),,https://cdn.pishow.tv/ott/live/1007/master.m3u8
 NOSUB,IN,6 TV Telugu (576p),,https://mumbai-edge.smartplaytv.in/6TVTelugu/index.m3u8
 NOSUB,CI,7 Info,,https://video1.getstreamhosting.com:1936/8042/8042/playlist.m3u8
-NOSUB,IN,9 Plus News (1080p),,https://stream.ottlive.co.in/9plusnews/index.m3u8
 NOSUB,IN,99TV (720p),,https://cdn.pishow.tv/ott/live/1211/master.m3u8
 NOSUB,SK,:24 (1080p),,http://88.212.15.50/live/test_trojka_25p/playlist.m3u8
 NOSUB,TR,A Haber (1080p),,https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/ahaber/ahaber.m3u8
+NOSUB,TR,A News (1080p),,https://raw.githubusercontent.com/yaskar661-lgtm/stream/refs/heads/main/filbox/anewshd.m3u8
 NOSUB,TR,A Para (1080p),,https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/apara/apara.m3u8
 NOSUB,AL,A2 CNN (1080p),,https://livea2cnn.digicom.al/live/smil:a2cnnweb.stream.smil/playlist.m3u8
 NOSUB,AL,A2 CNN Albania,,https://tv.a2news.com/live/smil:a2cnnweb.stream.smil/playlist.m3u8
@@ -3558,6 +3594,7 @@ NOSUB,IN,ABP Sanjha (576p),,https://fta.ektv.in/live/641/master.m3u8
 NOSUB,DO,Acento TV,,https://acentotv01.streamprolive.com/hls/live.m3u8
 NOSUB,CM,ACN TV (1080p),,https://cdn.acnlive.net/LiveApp/streams/hold_the_line.m3u8
 NOSUB,MX,ADN 40 (720p),,https://mdstrm.com/live-stream-playlist/60b578b060947317de7b57ac.m3u8
+NOSUB,CL,ADN TV (720p),,https://redirector.rudo.video/hls-video/931b584451fa6dd1313ee66efbfd5802e3f3bcea/adntv/adntv.smil/playlist.m3u8
 NOSUB,NG,Advocate Broadcasting Network,,srt://102.89.119.176:4001
 NOSUB,NG,Advocate Broadcasting Network,,https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_045/Stream/playlist.m3u8
 NOSUB,UK,Afghanistan International (720p),,https://hls.afintl.com/hls/stream.m3u8
@@ -3566,6 +3603,7 @@ NOSUB,FR,Africa 24 English (1080p),,https://edge20.vedge.infomaniak.com/livecast
 NOSUB,FR,Africanews English (720p),,https://cdn-euronews.akamaized.net/live/eds/africanews-en/25049/index.m3u8
 NOSUB,FR,Africanews French (720p),,https://cdn-euronews.akamaized.net/live/eds/africanews-fr/25050/index.m3u8
 NOSUB,GN,Afrik Info TV,,https://kali.vdopanel.com:3119/hybrid/play.m3u8
+NOSUB,IN,AJ Net News (576p),,http://stream.logichost.in:1935/AJNET/live/chunklist_w1891201465.m3u8
 NOSUB,IN,AKD Calcutta News (1080p),,https://live.legitpro.co.in/cnnnews/index.m3u8
 NOSUB,IN,Akhon Kolkata (478p),,https://server.playontv.in/ekhonkolkata/ekhonkolkata/index.m3u8
 NOSUB,SA,Al Alam Al Yawm,,https://mn-nl.mncdn.com/mekameleen/smil:mekameleentv.smil/chunklist_b928000.m3u8
@@ -3587,7 +3625,7 @@ NOSUB,QA,Al Jazeera Mubasher (1080p),,https://live-hls-apps-ajm-fa.getaj.net/AJM
 NOSUB,QA,Al Jazeera Mubasher 24 (1080p),,https://live-hls-apps-ajm24-fa.getaj.net/AJM24/index.m3u8
 NOSUB,QA,Al Jazeera Mubasher Broadcast 2 (1080p),,https://live-hls-apps-ajm2-fa.getaj.net/AJM2/index.m3u8
 NOSUB,LY,Al Masar TV (576p),,https://starmenajo.com/hls/almasar/index.m3u8
-NOSUB,YE,Al Masirah Mubacher (642p) [Not 24/7],,https://live2.cdnbridge.tv/AlmasirahMubasher/Mubasher_All/playlist.m3u8
+NOSUB,YE,Al Masirah (720p) [Not 24/7],,https://live.cdnbridge.tv/Almasirah/Almasirah_all/playlist.m3u8
 NOSUB,LB,Al Mayadeen TV (576p),,https://mdnlv.cdn.octivid.com/almdn/smil:mpegts.stream.smil/playlist.m3u8
 NOSUB,PS,Al Najah News (720p),,https://streaming.najah.edu:8443/hls/AlNajah.m3u8
 NOSUB,IQ,Al Sharqiya News (1080p),,https://indexforce.com/newshighres/mystream/playlist.m3u8
@@ -3673,7 +3711,6 @@ NOSUB,ES,Canal Sur Noticias,,https://cdnlive.codev8.net/rtvalive/smil:channel42.
 NOSUB,AR,Canal TDC,,https://tdcserver.com:19360/tdconlione-2/tdconlione-2.m3u8
 NOSUB,PK,Capital TV,,https://cdn4.mjunoon.tv:8087/streamtest/111M/chunks.m3u8
 NOSUB,DO,Carivision (1080p) [Geo-blocked],,https://ss2.tvrdomi.com:1936/carivision/carivision/playlist.m3u8
-NOSUB,CN,CCTV+ 1 (600p) [Not 24/7],,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL1.smil/playlist.m3u8
 NOSUB,CN,CCTV+ 2 (600p) [Not 24/7],,https://cd-live-stream.news.cctvplus.com/live/smil:CHANNEL2.smil/playlist.m3u8
 NOSUB,CN,CCTV-13 (720p),,http://74.91.26.218:82/live/cctv13hd.m3u8
 NOSUB,CN,CCTV-2 财经,,http://74.91.26.218:82/live/cctv2hd.m3u8
@@ -3705,7 +3742,6 @@ NOSUB,US,CNN HD (720p) [Geo-blocked],,http://212.5.144.156:8080/cnn/index.m3u8
 NOSUB,US,CNN International (1080p),,https://d3bp6dwmpbdajl.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-ury0meh5m4nzm/index.m3u8
 NOSUB,US,CNN International North America (1080p),,https://d2sybdl23b9psq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-bocx3i7bjz0dg/CNNFAST_GB.m3u8
 NOSUB,IN,CNN News 18 (1080p),,https://n18syndication.akamaized.net/bpk-tv/CNN_News18_NW18_MOB/output01/master.m3u8
-NOSUB,PT,CNN Portugal (720p),,https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8
 NOSUB,CZ,CNN Prima News (1080p),,http://88.212.15.50/live/test_cnn_pirma_news/playlist.m3u8
 NOSUB,TR,CNN Turk (1080p),,http://85.117.61.84/cnnturk/index.m3u8
 NOSUB,JP,CNNj (1080p),,http://103.255.250.188:5002/cs16.m3u8?channel=zhongying&gid=cs16&token=guoziyun
@@ -3737,11 +3773,12 @@ NOSUB,PK,Dunya News (720p) [Not 24/7],,https://imob.dunyanews.tv/livehd/ngrp:dun
 NOSUB,UK,Dunya News UK (720p) [Not 24/7],,https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
 NOSUB,MM,DVB TV (720p) [Geo-blocked],,https://live-stream.dvb.no/hls/stream_src/index.m3u8
 NOSUB,IN,DY 365 (360p),,https://cdn.smartstream.video/smartstream-us/dy365/dy365/playlist.m3u8
-NOSUB,KH,EAC News TV,,https://live.eac-news.com/LiveApp/streams/eacnews.m3u8
 NOSUB,MN,Eagle News HD,,https://cdn4.skygo.mn/live/disk1/Eagle/HLSv3-FTA/Eagle.m3u8
 NOSUB,EC,Ecotel TV (720p),,https://ecoteltv.streamseguro.com:5443/LiveApp/streams/streaming.m3u8
+NOSUB,GR,Egnatia TV (576p),,https://video.streams.ovh:1936/egnatiatv/egnatiatv/index.m3u8
 NOSUB,IN,Ekamra Bharat Odia (400p),,https://live.ekamraott.com/bharat/bharat/index.m3u8
 NOSUB,TR,Ekoturk (720p),,https://cdn.ekoturk.net/hls/master.m3u8
+NOSUB,BD,Ekushey TV (480p),,https://ekusheyserver.com/etvlivesn.m3u8
 NOSUB,CL,El Centro TV (720p),,https://v1.tustreaming.cl/diarioelcentrotv/index.m3u8
 NOSUB,DO,El Nuevo Diario TV (480p),,https://nuevodiario01.streamprolive.com/hls/live.m3u8
 NOSUB,ES,El País,,https://d2epgk1fomaa1g.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9n8y4tw0bk3an/live/fast-channel-el-pais/fast-channel-el-pais.m3u8
@@ -3751,7 +3788,6 @@ NOSUB,TN,Elyssa TV (1080p),,https://tv.elyssatv.com/live/master.m3u8
 NOSUB,DZ,Ennahar TV (1080p),,http://edge01.cdn.omxx.net/live/ar/dz/xx/ennahar_tv_algerie/index.m3u8
 NOSUB,GN,Espace TV (1080p),,https://edge11.vedge.infomaniak.com/livecast/ik:espacetv/manifest.m3u8
 NOSUB,UA,Espreso TV (1080p),,https://api-tv.ipnet.ua/api/v1/manifest/2118742594.m3u8
-NOSUB,IT,Etna Espresso Channel (720p),,https://5db313b643fd8.streamlock.net/Etnachannelponte/Etnachannelponte/playlist.m3u8
 NOSUB,MN,ETV,,https://cdn4.skygo.mn/live/disk1/ETV/HLSv3-FTA/ETV.m3u8
 NOSUB,IN,ETV Andhra Pradesh (1080p),,https://dydgqt7gwzwgp.cloudfront.net/v1/fbb2721f72d04c66a545fee9ca8c728c/airtFED4D.m3u8
 NOSUB,IN,ETV News (1080p),,https://cc-3448kp65yhc5w.akamaized.net/WWBI/Amagi/ETV_News_IN/playlist.m3u8
@@ -3768,7 +3804,6 @@ NOSUB,FR,Euronews Italian (720p),,https://acb6ca89.wurl.com/master/f36d25e7e52f1
 NOSUB,RO,Euronews Romania (576p),,https://hls02ns.antenaplay.ro/hls/euronews-ro-sd/index.m3u8
 NOSUB,FR,Euronews Russian (1080p),,https://stream8.cinerama.uz/1024/tracks-v1a1/mono.m3u8
 NOSUB,FR,Euronews Spanish (1080p),,https://iptv.bitred.cl/euronews/index.m3u8
-NOSUB,FR,Europe 1 TV (1080p),,https://raw.githubusercontent.com/Paradise-91/ParaTV/main/streams/misc/europe-1-tv-dm.m3u8
 NOSUB,PE,Exitosa TV (1080p),,http://190.93.224.42/EXITOSA/index.m3u8
 NOSUB,SE,Expressen TV (1080p),,https://cdn0-03837-liveedge0.dna.ip-only.net/03837-liveedge0/smil:03837-tx2/playlist.m3u8
 NOSUB,TR,Finans Turk TV (720p),,https://yayin30.haber100.com/live/finansturk/playlist.m3u8
@@ -3819,6 +3854,7 @@ NOSUB,US,HLN (720p),,http://23.237.104.106:8080/USA_HLN/index.m3u8
 NOSUB,IN,HMTV (India) (720p),,https://cdn.pishow.tv/ott/live/280/master.m3u8
 NOSUB,IN,HNN 24x7 (576p),,https://mumt07.tangotv.in/zHjX9OFlHNN24X7/index.m3u8
 NOSUB,IN,Hornbill TV (576p),,https://fta.ektv.in/live/710/master.m3u8
+NOSUB,IQ,I News (1080p),,https://live.i-news.tv/hls/stream.m3u8
 NOSUB,IL,i24NEWS Arabic (1080p),,https://hlspackager.akamaized.net/live/DB/i24_ARABIC/HLS/i24_ARABIC.m3u8
 NOSUB,IL,i24NEWS English World (1080p),,https://hlspackager.akamaized.net/live/DB/i24_ENGLISH/HLS/i24_ENGLISH.m3u8
 NOSUB,IL,i24NEWS French (1080p),,https://i24newsfrench-cdn.encoders.immergo.tv/master.m3u8
@@ -3913,7 +3949,6 @@ NOSUB,IN,Manorama News (1080p),,https://mmtvlive3.akamaized.net/v1/master/673630
 NOSUB,IN,Mantavya News (576p),,https://d1msejlow1t3l4.cloudfront.net/fta/mantavya/playlist.m3u8
 NOSUB,HN,Mas Noticias Television (720p),,https://www.amixtv.com:8081/mntvh/index.m3u8
 NOSUB,IN,Mathrubhumi News (720p),,https://dn5yap910rvbg.cloudfront.net/live/mbnews/master.m3u8
-NOSUB,IN,ME24 Tamil (720p),,https://stream.onecloudlive.in/orange/ME24TAMIL/index.m3u8
 NOSUB,MA,Medi1TV Afrique (1080p),,https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-afrique_tm7tu45/playlist.m3u8
 NOSUB,MA,Medi1TV Arabic (1080p),,https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-arabic_g90v4ec/playlist.m3u8
 NOSUB,MA,Medi1TV Maghreb (1080p),,https://cdn.live.easybroadcast.io/abr_corp/83_medi1tv-maghreb_jnbspmg/playlist.m3u8
@@ -3938,7 +3973,6 @@ NOSUB,IN,Mojo TV (576p),,https://mumt07.tangotv.in/zHjX9OFlMOJOTV/index.m3u8
 NOSUB,CO,Momento24,,https://backupmaxmedia.hvmultiplay.com/hls/stream2/momento24.m3u8
 NOSUB,MC,Monaco Info (1080p),,https://webtv.monacoinfo.com/live/prod/index.m3u8
 NOSUB,IN,Moon TV (576p),,https://cdn.pishow.tv/ott/live/1121/master.m3u8
-NOSUB,MM,MRTV News,,https://mrtvott.com/cache/MRTV-NEWS-HD/master.m3u8
 NOSUB,US,MS NOW (432p),,https://tvsen6.aynaott.com/msnbc/index.m3u8
 NOSUB,FI,MTV Uutiset Live,,https://live.streaming.a2d.tv/content/channels/uutiset/cmaf.m3u8
 NOSUB,AR,Multivision Federal,,https://videostream.shockmedia.com.ar/hls/multivisionfederal/multivisionfederal.m3u8
@@ -3962,7 +3996,6 @@ NOSUB,ES,Negocios,,https://streaming013.gestec-video.com/hls/negociostv.m3u8
 NOSUB,IN,News 1 India (576p),,https://fta.ektv.in/live/102/102_0.m3u8
 NOSUB,IN,News 1st (576p),,https://d1msejlow1t3l4.cloudfront.net/fta/News1st/playlist.m3u8
 NOSUB,IN,News 21 (1080p),,https://stream.ottlive.co.in/news21/index.m3u8
-NOSUB,BD,News 21 Bangla TV (1080p),,http://103.190.133.68:1935/news21live/live/playlist.m3u8
 NOSUB,AL,News 24 (Albania) (392p),,http://tv.balkanweb.com:8081/news24/livestream/playlist.m3u8
 NOSUB,IN,News 24 (India) (720p),,https://stream.ottlive.co.in/news24/index.m3u8
 NOSUB,IN,News 24 MP & Chhattisgarh (576p),,https://fta.ektv.in/live/303/master.m3u8
@@ -3998,6 +4031,7 @@ NOSUB,IN,News18 Bihar Jharkhand (1080p),,https://n18syndication.akamaized.net/bp
 NOSUB,IN,News18 Delhi NCR JK (1080p),,https://n18syndication.akamaized.net/bpk-tv/News18_JKLH_NW18_MOB/output01/master.m3u8
 NOSUB,IN,News18 Gujarati (1080p),,https://n18syndication.akamaized.net/bpk-tv/News18_Gujarati_NW18_MOB/output01/master.m3u8
 NOSUB,IN,News18 India (1080p),,https://n18syndication.akamaized.net/bpk-tv/News18_India_NW18_MOB/output01/master.m3u8
+NOSUB,IN,News18 Kannada (1080p),,https://n18syndication.akamaized.net/bpk-tv/News18_Kannada_NW18_MOB/output01/master.m3u8
 NOSUB,IN,News18 Kerala (1080p),,https://n18syndication.akamaized.net/bpk-tv/News18_Kerala_NW18_MOB/output01/master.m3u8
 NOSUB,IN,News18 Madhya Pradesh/Chhattisgarh (1080p),,https://n18syndication.akamaized.net/bpk-tv/News18_MP_Chhattisgarh_NW18_MOB/output01/master.m3u8
 NOSUB,IN,News18 Marathi (1080p),,https://n18syndication.akamaized.net/bpk-tv/News18_Lokmat_NW18_MOB/output01/master.m3u8
@@ -4057,6 +4091,7 @@ NOSUB,IN,Prime News (1080p),,https://stream.ottlive.co.in/primenews/index.m3u8
 NOSUB,IN,Prime9 News (1080p),,https://mumbai-edge.smartplaytv.in/Prime9News/index.m3u8
 NOSUB,CA,Probashi TV News (1080p),,http://158.69.24.53:8080/probashi_tv/index.m3u8
 NOSUB,GR,Pronews TV (720p),,https://pro.free.hr:3887/live/pronewslive.m3u8
+NOSUB,IN,Prudent Media (1080p),,https://prudentmcdn.rixcast.com/prudentm.m3u8
 NOSUB,MX,PSN Canal 45.2 (288p),,https://srspsn2.live/live/livestream.m3u8
 NOSUB,IN,PTC News (576p),,https://fta.ektv.in/live/182/master.m3u8
 NOSUB,UA,PTV (Ukraine) (720p),,https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
@@ -4072,6 +4107,7 @@ NOSUB,AR,Quantica TV,,https://videostream.shockmedia.com.ar:19360/quanticatv/qua
 NOSUB,IN,Raatdin Bangla (720p),,https://server.playontv.in/raatdinbangla/index.m3u8
 NOSUB,PA,Radio Ancon (720p),,https://www.streaming507.net:19360/anconvideo/anconvideo.m3u8
 NOSUB,PR,Radio Isla TV (1080p),,https://panel2.videocontentstreaming.com/live/4fd37e086394ac7e11a87acbc55e8f91.m3u8
+NOSUB,PE,Radio Uno Tacna (720p),,https://live-evg7.tv360.bitel.com.pe/bitel/radiounotv/playlist.m3u8
 NOSUB,IT,Rai News 24 HD (1080p),,https://d3k8wzt41aflvx.cloudfront.net/RAINEWS24/Live.m3u8
 NOSUB,IT,Rai News 24 Ⓖ,,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=1&output=7&forceUserAgent=rainet/4.0.5
 NOSUB,IN,Raj News Kannada (576p),,https://cdn.pishow.tv/ott/live/1507/master.m3u8
@@ -4133,7 +4169,6 @@ NOSUB,AE,Sky News Arabia Vertical SD (1280p) [Not 24/7],,https://stream.skynewsa
 NOSUB,UK,Sky News Weather Ⓖ,,https://distro001-gb-hls1-prd.delivery.skycdp.com/easel_cdn/ngrp:weather_loop.stream_all/playlist.m3u8
 NOSUB,BE,Sterk TV (1080p),,https://hlspackager.akamaized.net/live/DB/STERK_TV/HLS/STERK_TV.m3u8
 NOSUB,IN,STV Haryana News (576p),,http://103.175.73.12:8080/live/607/607_0.m3u8
-NOSUB,PY,Suceso TV (720p) [Not 24/7],,https://live.enhdtv.com:8081/8060/index.m3u8
 NOSUB,PK,Such TV (1080p),,https://video.primexsports.com/suchnews/live/playlist.m3u8
 NOSUB,PL,Super Express TV (1080p),,https://prx-y5cf8.mediatool.tv/playout/sepl-abr67/index.m3u8
 NOSUB,IN,Surya Samachar (576p),,https://d1msejlow1t3l4.cloudfront.net/fta/suryasamachar/playlist.m3u8
@@ -4155,7 +4190,6 @@ NOSUB,VE,Telesur HD (1080p),,https://mblesmain01.telesur.ultrabase.net/mbliveMai
 NOSUB,DO,Television del Este (1080p) [Not 24/7],,https://edge.essastream.com/televisiondeleste/tracks-v1a1/mono.m3u8
 NOSUB,PL,Telewizja Biznesowa (1080p),,https://s-pl-01.mediatool.tv/playout/tbpl-abr/index.m3u8
 NOSUB,IT,TGCom24 (720p),,https://d3k8wzt41aflvx.cloudfront.net/TGCOM24/Live.m3u8
-NOSUB,TR,TGRT Haber (720p),,https://canli.tgrthaber.com/tgrt.m3u8
 NOSUB,IN,The Unmute (1080p),,https://stream.ottlive.co.in/unmute/index.m3u8
 NOSUB,IN,The Voice TV (1080p),,https://legitpro.co.in/thevoicetv/thevoicetv/index.m3u8
 NOSUB,US,The Young Turks (720p),,https://tyt-samsungus.amagi.tv/playlist.m3u8
@@ -4176,6 +4210,7 @@ NOSUB,TR,TRT World,,https://tv-trtworld.medya.trt.com.tr/master.m3u8
 NOSUB,TR,TRT World (720p),,https://mumbai-edge.smartplaytv.in/TRTWorld/index.m3u8
 NOSUB,TR,TRT World HD,,https://dash2.antik.sk/live/test_trt_world_atktv/playlist.m3u8
 NOSUB,TR,TurkHaber TV (720p),,https://edge1.socialsmart.tv/turkhaber/bant1/playlist.m3u8
+NOSUB,CL,Turno (720p),,https://redirector.dps.live/hls/turno/playlist.m3u8
 NOSUB,XK,TV Arta (720p),,https://gjirafa-video-live.gjirafa.net/gjvideo-live/mps-vgx-u9p-qv1/index.m3u8
 NOSUB,BR,TV Brusque (720p),,https://5ad482a77183d.streamlock.net/rodrigotvbrusque.com.br/5d880199c902eb4a1e8df00d/playlist.m3u8
 NOSUB,HR,TV Jadran (720p) [Not 24/7],,https://tvjadran.stream.agatin.hr:3412/live/tvjadranlive.m3u8
@@ -4188,7 +4223,6 @@ NOSUB,IN,TV30 India (1080p),,https://stream.tv30bharat.com/hls/shree/bhattji.m3u
 NOSUB,IN,TV45 (1080p),,https://server.livelegitpro.in/bnews24/bnews24/video.m3u8
 NOSUB,IN,TV5 Kannada (576p),,https://mumt07.tangotv.in/zHjX9OFlTV5KANNADA/index.m3u8
 NOSUB,IN,TV5 News (576p),,https://cdn.pishow.tv/ott/live/387/master.m3u8
-NOSUB,IN,TV7 Bharat (1080p),,https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/797fcff8-10d6-4c9c-a409-8d0c4fa5c8dd/index.m3u8
 NOSUB,IN,TV7 National (1080p),,https://stream.ottlive.co.in/tv7national/index.m3u8
 NOSUB,IN,TV9 Bangla (1080p),,https://amg01106-amg01106c1-amgplt0747.playout.now3.amagi.tv/amg01106c1/hls.m3u8
 NOSUB,IN,TV9 Bharatvarsh (1080p),,https://amg01106-amg01106c2-amgplt0747.playout.now3.amagi.tv/amg01106c2/hls.m3u8
@@ -4244,10 +4278,8 @@ NOSUB,IN,Zee Rajasthan (720p),,https://vg-zeefta.akamaized.net/ptnr-yupptv/title
 NOSUB,IN,Zee Telugu News (720p),,https://d116gfrn8orazi.cloudfront.net/index.m3u8?akes=eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJleHAiOjE3NjcxOTc5NzJ9.O4qmdMPbHwKrCg6hFXvD70vjSPWKQd0a7NrjmFdeMB8
 NOSUB,IN,Zee Uttar Pradesh/Uttarakhand (720p),,https://duw35ict5q7th.cloudfront.net/index_3.m3u8
 NOSUB,BY,Беларусь 24,,https://edge55.dc.beltelecom.by/ngtrk/smil:belarus24.smil/playlist.m3u8
-NOSUB,RU,Крым 24,,https://cdn.1tvcrimea.ru/24tvcrimea.m3u8
 NOSUB,ID,Rinjani TV,,https://rinjanitv.cloud/hls/tvkabel.m3u8
 NOSUB,US,Detetives Medicos,PT,https://jmp2.uk/plu-638df93ae2f2a3000737c168.m3u8
-NOSUB,DE,kabel eins Doku (720p),DEU,https://s6.hopslan.com/dokuX/index.m3u8
 NOSUB,CA,NatureTime LATAM (684p),ES,https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8
 NOSUB,US,Pluto TV Animais,PT,https://jmp2.uk/plu-6474aa984cfc2c0008883a92.m3u8
 NOSUB,US,Pluto TV Investigacao,PT,https://jmp2.uk/plu-5f32cf37c9ff2b00082adbc8.m3u8
@@ -4275,6 +4307,7 @@ NOSUB,CN,CCTV-Weapon & Technology (1080p),,http://38.75.136.137:98/gslb/dsdqpub/
 NOSUB,CN,CGTN Documentary (1080p),,https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 NOSUB,US,Court TV,,https://content.uplynk.com/channel/6c0bd0f94b1d4526a98676e9699a10ef.m3u8
 NOSUB,CZ,CT2,,http://88.212.15.50/live/test_ct2_25p/playlist.m3u8
+NOSUB,IN,DocuBay TV (1080p),,https://cc-mgr91yrk4pehy.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-mgr91yrk4pehy/playlist.m3u8
 NOSUB,NL,DocuBox,,https://dash3.antik.sk/live/test_docubox_medium_atk/playlist.m3u8
 NOSUB,NL,DocuBox Polska,,https://vuvuu-geil-m3u8.yaskar661.workers.dev/?url=https%3A%2F%2Fvavoo.to%2Fvavoo-iptv%2Fplay%2F28937292062f43eb29b758
 NOSUB,DE,Dokusat (1080p),,https://muc3.iptv-playoutcenter.de/dokusat/dokusat1/playlist.m3u8
@@ -4284,7 +4317,6 @@ NOSUB,KR,EBS 2 Ⓢ,,https://ebsonair.ebs.co.kr/ebs2familypc/familypc1m/playlist.
 NOSUB,KR,EBS English Ⓢ,,https://ebsonair.ebs.co.kr/plus3familypc/familypc1m/playlist.m3u8
 NOSUB,KR,EBS Plus 1 Ⓢ,,https://ebsonair.ebs.co.kr/plus1familypc/familypc1m/playlist.m3u8
 NOSUB,KR,EBS Plus 2 Ⓢ,,https://ebsonair.ebs.co.kr/plus2familypc/familypc1m/playlist.m3u8
-NOSUB,DO,Ecovision (720p),,https://streaming.grupomediosdelnorte.com:19360/ecovision/ecovision.m3u8
 NOSUB,IN,Epic Crimes (1080p),,https://cc-wsuyg2uxeak04.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-wsuyg2uxeak04/master.m3u8
 NOSUB,IR,EPlanet TV,,https://eplhls.wns.live/hls/stream.m3u8
 NOSUB,US,Get.factual (720p),,https://d1nhni5l2n8hjt.cloudfront.net/gf.m3u8
@@ -4295,6 +4327,7 @@ NOSUB,CZ,History (Czech Republic),,http://88.212.15.50/live/test_history/playlis
 NOSUB,HU,History (Hungary),,http://88.212.7.14/live/history_hun/index.m3u8
 NOSUB,US,History (United States) (720p),,http://212.5.144.156:8080/history/index.m3u8
 NOSUB,US,History 2 Latin America (1080p),,http://138.121.15.230:9002/HISTORY-2/index.m3u8
+NOSUB,US,History Latin America (1080p),,http://15.204.246.24:8080/HistoryHD/index.m3u8
 NOSUB,BG,ID,,http://213.91.179.28:8000/play/a0c0
 NOSUB,FR,Into Crime (1080p),,https://amg00711-zylo-amg00711c10-rakuten-fr-6731.playouts.now.amagi.tv/playlist.m3u8
 NOSUB,HU,Investigation Discovery (Hungary),,http://88.212.7.14/live/id_hun/index.m3u8
@@ -4302,7 +4335,6 @@ NOSUB,US,Investigation Discovery (United States) (1080p) [Geo-blocked],,http://2
 NOSUB,IT,Italiana (1080p),,https://d3k8wzt41aflvx.cloudfront.net/RAIScuola/Live.m3u8
 NOSUB,IQ,Karbala Documentary,,https://ktvlive.online/stream/hls/ch3.m3u8
 NOSUB,US,Law & Crime (720p),,https://a-cdn.klowdtv.com/live3/law_720p/playlist.m3u8
-NOSUB,US,Military History (720p),,https://frndly.keralive.workers.dev/v1/master/840a24ccd7c75076211d060179b3ad0c64fdc6ca/militaryhistory_live_nr/ab44a8245afe413db1169317ee5cda08/index.m3u8?type=ae2
 NOSUB,MM,MWD Documentary [Geo-blocked],,http://203.81.84.130/hls/mwd_document/index.m3u8
 NOSUB,RU,Nano HD (1080p),,http://185.23.80.23:8080/NANO_HD/index.m3u8
 NOSUB,BG,National Geographic (Bulgaria),,http://213.91.179.28:8000/play/a0ct
@@ -4310,6 +4342,7 @@ NOSUB,CZ,National Geographic (Czech Republic),,http://88.212.15.50/live/test_ngc
 NOSUB,HU,National Geographic (Hungary),,http://88.212.7.14/live/ngc_hun/index.m3u8
 NOSUB,MX,National Geographic (Mexico) (1080p),,http://138.121.15.230:9002/NAT-GEO/index.m3u8
 NOSUB,US,National Geographic (United States) (720p),,http://212.5.144.156:8080/natgeo/index.m3u8
+NOSUB,US,National Geographic Latin America (1080p),,http://15.204.246.24:8080/NatGeoHD/index.m3u8
 NOSUB,BG,National Geographic Wild (Bulgaria),,http://213.91.179.28:8000/play/a0cu
 NOSUB,CZ,National Geographic Wild (Czech Republic),,http://88.212.15.50/live/test_ngw/playlist.m3u8
 NOSUB,HU,National Geographic Wild (Hungary),,http://88.212.7.14/live/ngw_hun/index.m3u8
@@ -4352,6 +4385,7 @@ NOSUB,ID,MQTV (720p) [Not 24/7],,https://5bf7b725107e5.streamlock.net/mqtv/mqtv/
 NOSUB,ID,Nabawi TV (720p),,http://202.150.161.117:8000/play/NabawiTV
 NOSUB,GR,4E,,http://eu2.tv4e.gr:1935/live/myStream.sdp/playlist.m3u8
 NOSUB,EG,Aghapy TV,,https://5b622f07944df.streamlock.net/aghapy.tv/aghapy.smil/playlist.m3u8
+NOSUB,SA,Al Sunnah Al Nabawiyah TV,,http://m.live.net.sa:1935/live/sunnah/gmswf.m3u8
 NOSUB,IQ,Alabbassia TV,,https://stream.alabbassia.com/live/alabbassia/index.m3u8
 NOSUB,FI,Alfa Ⓢ,,https://irrtv2.digitacdn.net/live/ott/irrtv/playlist.m3u8?organizationId=229401409&suiteItemId=230439940
 NOSUB,LB,Aliman TV,,https://svs.itworkscdn.net/alimanlive/imantv.smil/playlist.m3u8
@@ -4375,8 +4409,6 @@ NOSUB,FI,Taivas TV7,,https://vod.tv7.fi/tv7-fi/_definst_/smil:tv7-fi.smil/playli
 NOSUB,EE,TBN Baltia,,http://dc.tbnbaltia.eu:8088/dvr/rewind-21600.m3u8
 NOSUB,AL,TV 7 Albania,,https://rpn3.bozztv.com/albaniatv/Med7-TV7Tirana/index.m3u8
 NOSUB,PL,Bigtime Ⓢ,CC-POL,https://103f01c3ff79408e83c9212f8a374ecc.mediatailor.us-east-1.amazonaws.com/v1/master/0fb304b2320b25f067414d481a779b77db81760d/RakutenTV-eu_BjgtjmeDarmoweFilmy/playlist.m3u8
-NOSUB,DE,BR Nord Ⓖ,DE,https://mcdn.br.de/br/fs/bfs_nord/hls/de/master.m3u8
-NOSUB,DE,BR Süd Ⓖ,DE,https://mcdn.br.de/br/fs/bfs_sued/hls/de/master.m3u8
 NOSUB,US,Casos de la Dra. Polo,ES,https://jmp2.uk/plu-60d393e5579a420007ee553c.m3u8
 NOSUB,US,CNN Noticias,ES,https://jmp2.uk/plu-673248f9030a2c0008033af8.m3u8
 NOSUB,US,Construcciones Asombrosas,ES,https://jmp2.uk/plu-673249433a61d400087a51ed.m3u8
@@ -4421,7 +4453,6 @@ NOSUB,GR,91NRG,,http://tv.nrg91.gr:1935/onweb/live/master.m3u8
 NOSUB,IE,98FM,,https://live-bauerie.sharp-stream.com/98
 NOSUB,IN,ABP Majha,,https://d2l4ar6y3mrs4k.cloudfront.net/live-streaming/majha-livetv/master.m3u8
 NOSUB,GR,Acheloos,,https://acheloostv.streamings.gr/live/stream/index.m3u8
-NOSUB,GR,Action24,,https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
 NOSUB,PT,ADtv Ⓢ,,https://playout172.livextend.cloud/liveiframe/_definst_/ngrp:liveartvabr_abr/playlist.m3u8
 NOSUB,FR,Air Connect TV,,https://tv.airconnectradio.com/live.m3u8
 NOSUB,MN,Aist Global,,https://cdn4.skygo.mn/live/disk1/GlobalTV/HLSv3-FTA/GlobalTV.m3u8
@@ -4447,6 +4478,7 @@ NOSUB,BY,Belarus 4 Vitebsk Ⓢ,,https://ngtrk.dc.beltelecom.by/vtv/bt4.stream/pl
 NOSUB,IT,Bella e Monella TV,,https://58d921499d3d3.streamlock.net/RadioBelllaemonellaTV/livestream/playlist.m3u8
 NOSUB,IT,Bergamo Tv,,https://db142859fd5541b09de25d6507f1f2d3.msvdn.net/live/S17501676/oIxAsgEEA46M/playlist.m3u8?DVR
 NOSUB,GR,Best TV,,https://besttv.siliconweb.com/bestTV/live_abr/playlist.m3u8
+NOSUB,CL,Bio Bio TV,,https://redirector.rudo.video/hls-video/339f69c6122f6d8f4574732c235f09b7683e31a5/bbtv/bbtv.smil/playlist.m3u8
 NOSUB,US,Botflix Radioo,,https://hls.botflix.tv/radioo/index.m3u8
 NOSUB,HU,Budapest Európa TV,,https://cloudfront44.lexanetwork.com:1344/freerelay/bpetv.sdp/playlist.m3u8
 NOSUB,BE,BX1,,https://59959724487e3.streamlock.net/stream/live/playlist.m3u8
@@ -4463,6 +4495,7 @@ NOSUB,IT,Canale 8 Campania,,https://59d7d6f47d7fc.streamlock.net/canale8/canale8
 NOSUB,IT,Cittaceleste Tv,,https://sportitaliaamd.akamaized.net/live/Cittaceleste/hls/A990687F506536598442FC5CD12C97CB78873FBA/index.m3u8
 NOSUB,BG,City TV Ⓢ,,https://tv.city.bg/play/tshls/citytv/index.m3u8
 NOSUB,HU,CityTV (Belváros Lipótváros),,https://citytv.hu/playlist.m3u8
+NOSUB,KR,CJB TV,,http://1.222.207.80:1935/live/cjbtv/playlist.m3u8
 NOSUB,IT,Company Tv,,https://company.fluid.stream/CompanyTV/smil:Company_ALL.smil/playlist.m3u8
 NOSUB,HU,Cool,,http://141.94.193.53:80/Cool_HD/index.m3u8
 NOSUB,US,Coreano by CJ ENM (1080p),,https://d32e935uzaanj4.cloudfront.net/e66911c8_a9c5_4206_979f_1ad694dcb8ad/hls/playlist.m3u8
@@ -4475,6 +4508,7 @@ NOSUB,GR,Delta Evros,,http://81.171.10.42:1935/liveD/DStream.sdp/chunklist_w8190
 NOSUB,IT,Delta Tv,,http://hbbtv-server.zivoli.it:8080/hls/deltatv/deltatv/index.m3u8
 NOSUB,IT,Deluxe 139,,https://59d7d6f47d7fc.streamlock.net/pierstyle/pierstyle/playlist.m3u8
 NOSUB,UK,Dennis and Gnasher (1080p),,https://d1upcw8nab85tc.cloudfront.net/dngn.m3u8
+NOSUB,IT,Digital Tv7 Benevento,,http://streaming.senecadot.com/live/flv:tv7.sdp/playlist.m3u8
 NOSUB,HU,DTV Ⓖ,,https://cloudfront44.lexanetwork.com:1344/relay44_1/livestream002.sdp/playlist.m3u8
 NOSUB,IE,Dublin's Q102,,https://onic.dublin.live.stream.broadcasting.news/stream-q102
 NOSUB,HU,Duna TV Ⓖ,,http://141.94.193.53:80/Duna_HD/index.m3u8
@@ -4537,11 +4571,9 @@ NOSUB,GR,Kriti TV,,https://cretetvlive.siliconweb.com/cretetv/liveabr/playlist.m
 NOSUB,FO,KVF Sjónvarp,,https://w-live-edge1.kringvarp.fo/uttanlands/_definst_/smil:uttanlands.smil/playlist.m3u8
 NOSUB,IT,La Nuova Tv,,https://5dcabf026b188.streamlock.net/lanuovatvbas/livestream/playlist.m3u8
 NOSUB,IT,La Tenda Tv,,https://2-fss-1.streamhoster.com/pl_148/206202-2980948-1/playlist.m3u8
-NOSUB,IT,La tr3 Marsala,,https://tsw.streamingwebtv24.it:1936/eslife1/eslife1/playlist.m3u8
 NOSUB,IT,La7,,https://d1chghleocc9sm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-evfku205gqrtf/Live.m3u8
 NOSUB,IT,Lab Tv,,https://customer-yzibk50951uq418a.cloudflarestream.com/a58893dee4b9922a75e41b4ec4243f84/manifest/video.m3u8
 NOSUB,IT,LaC Tv Calabria,,https://f5842579ff984c1c98d63b8d789673eb.msvdn.net/live/S47282891/JWjL3xqPf4bX/playlist.m3u8
-NOSUB,IT,Lazio Tv,,https://5f11919dca3bd.streamlock.net/laziotv/laziotv/playlist.m3u8
 NOSUB,IT,Le Cronache Lucane Tv,,http://stucazz.com:8888/hls/cronache.m3u8
 NOSUB,GR,Lepanto,,https://fr.crystalweb.net:1936/lepantotv/lepantotv/playlist.m3u8
 NOSUB,EE,Life TV Europe,,https://lifetv.bitflip.ee/live/stream1.m3u8
@@ -4561,6 +4593,7 @@ NOSUB,MN,Mongolian Plus1,,https://cdn4.skygo.mn/live/disk1/VolumePlus/HLSv3-FTA/
 NOSUB,IT,Motori Tv,,https://64b16f23efbee.streamlock.net/servizio01/servizio01/playlist.m3u8
 NOSUB,FI,MTV Ava,,https://live-fi.tvkaista.net/ava/live.m3u8?src=freetv
 NOSUB,LB,MTV Lebanon,,https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mtv-lebanon/b8ebb2a5affb812f1541712adde10e26/index.m3u8
+NOSUB,FI,MTV Sub,,https://live-fi.tvkaista.net/sub/live.m3u8?src=freetv
 NOSUB,HU,Nat Geo,,http://141.94.193.53:80/Nat_Geo_HD/index.m3u8
 NOSUB,IN,NDTV Profit,,https://ndtvprofit.akamaized.net/hls/live/2107404/ndtvprofit/master_1.m3u8
 NOSUB,IE,Newstalk,,https://live-bauerie.sharp-stream.com/NT
@@ -4627,7 +4660,6 @@ NOSUB,IT,Radio Radiosa Tv,,https://stream7.zivoli.it/radiosatv/radiosatv/playlis
 NOSUB,IT,Radio Ritmo 80 TV,,https://tvd-rit80.fluid.stream/Ritmo80TV/livestream/playlist.m3u8
 NOSUB,IT,Radio Studio TV,,https://stream10.xdevel.com/video0s978116-2477/stream/playlist.m3u8
 NOSUB,IT,Radio Taormina TV,,https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
-NOSUB,IT,Radio Televisione Sarda,,https://stream.ejatv.com/memfs/dff807e1-b3b2-49f5-92d6-5b178be4eb6d.m3u8
 NOSUB,IT,Radio Tivù Azzurra,,https://video.azotosolutions.com:9553/radiotivuazzurralive/radiotivuazzurralive/playlist.m3u8
 NOSUB,IT,Radio ZETA,,https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S9346184/XEx1LqlYbNic/playlist.m3u8
 NOSUB,IT,Radio24-IlSole24OreTV,,https://ilsole24ore-radiovisual.akamaized.net/hls/live/2035302/persidera/master.m3u8
@@ -4650,6 +4682,7 @@ NOSUB,IT,Rai Radio 2 Visual Radio,,https://mediapolis.rai.it/relinker/relinkerSe
 NOSUB,IT,Rai Storia,,https://d3k8wzt41aflvx.cloudfront.net/RAIStoria/Live.m3u8
 NOSUB,IT,Rai Storia Ⓖ,,https://mediapolis.rai.it/relinker/relinkerServlet.htm?cont=746990&output=7&forceUserAgent=rainet/4.0.5
 NOSUB,IT,Rai World Premium (1080p),,https://d3k8wzt41aflvx.cloudfront.net/RAIP/Live.m3u8
+NOSUB,NG,Rave TV,,https://viewmedia7219.bozztv.com/wmedia/viewmedia100/web_039/Stream/playlist.m3u8
 NOSUB,IT,RDS Social TV,,https://stream.rdstv.radio/index.m3u8
 NOSUB,IT,Real Time,,https://streaming.aurora.enhanced.live/live/mpc/enl0eG1mLmVncmVzcy5mZDJ2eHI=/out/v1/IT_SIMULCAST/REALTIME/CMAF/index.m3u8
 NOSUB,PL,Red Carpet TV International (1080p),,https://fast-rakuten.okast.tv/fa2e8c4385712f9a9076eaf728c751de/channels/1a6ecfaa-40c6-41b8-8634-595c424f856e/21f67fd1-4d21-43ba-8ad8-3afac9982c25/master.m3u8
@@ -4670,6 +4703,7 @@ NOSUB,ES,RNE para todos,,https://rtvelivestream.rtve.es/rtvesec/rne/rne_para_tod
 NOSUB,IT,Rossini Tv,,https://stream.rossinitv.it/memfs/3bca4ad7-adfc-4610-ac0e-e826743ddc57.m3u8
 NOSUB,RU,RT Д Русский Ⓖ,,https://hls.rt.com/hls/rtdru.m3u8
 NOSUB,IT,RTC Quarta Rete,,https://msh0232.stream.seeweb.it/live/stream00.sdp/playlist.m3u8
+NOSUB,HK,RTHK TV 31,,https://rthktv31-live.akamaized.net/hls/live/2036818/RTHKTV31/master.m3u8
 NOSUB,XK,RTK 3,,https://gjirafa-video-live.gjirafa.net/gjvideo-livestream/rtk3/index.m3u8
 NOSUB,IT,RTL 102.5,,https://dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S97044836/tbbP8T1ZRPBL/playlist.m3u8
 NOSUB,IT,RTL 102.5 + Plus,,https://streamcdng14-dd782ed59e2a4e86aabf6fc508674b59.msvdn.net/live/S82929343/cAcsSu4Wecc5/chunklist_b5256000.m3u8
@@ -4715,7 +4749,6 @@ NOSUB,IE,Sunshine 106.8,,https://playerservices.streamtheworld.com/api/livestrea
 NOSUB,IT,Super J Tv,,https://59d39900ebfb8.streamlock.net/SuperJtv/SuperJtv/playlist.m3u8
 NOSUB,IT,Supertv,,http://wms.shared.streamshow.it:1935/supertv/supertv/live.m3u8
 NOSUB,CL,T13 en vivo,,https://redirector.rudo.video/hls-video/10b92cafdf3646cbc1e727f3dc76863621a327fd/t13/t13.smil/playlist.m3u8
-NOSUB,IT,T9,,https://streaming.softwarecreation.it/tnove/tnove/playlist.m3u8
 NOSUB,SK,TA3,,https://sktv.mxnticek.eu/new/stream.php?ch=TA3
 NOSUB,DE,Tagesschau24,,https://tagesschau.akamaized.net/hls/live/2020115/tagesschau/tagesschau_1/master.m3u8
 NOSUB,GB,TalkTV,,https://488f4ce4.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctZ2JfVGFsa19ITFM/playlist.m3u8
@@ -4727,7 +4760,6 @@ NOSUB,IT,Tele Abruzzo Tv,,http://uk4.streamingpulse.com:1935/TeleabruzzoTV/Telea
 NOSUB,IT,Tele Belluno,,https://g2qd3exzy7an-hls-live.mariatvcdn.it/livetelebelluno/be0e3154b820953ce1a94a937bb2bb5d.sdp/playlist.m3u8
 NOSUB,IT,Tele Bruzzano,,https://playerssl.telemia.tv/fileadmin/hls/Telebruzzano/telebruzzano_mediachunks.m3u8
 NOSUB,IT,Tele Chiara,,http://fms.tvavicenza.it:1935/telechiara/diretta/playlist.m3u8
-NOSUB,IT,Tele Cupole,,https://load-balancer.azotosolutions.com/cdnedge40/telecupole/playlist.m3u8
 NOSUB,IT,Tele Foggia,,https://59d7d6f47d7fc.streamlock.net/telefoggia/telefoggia/playlist.m3u8
 NOSUB,IT,Tele Friuli,,https://5757bf2aa08e42248fb9b9d620f5d900.msvdn.net/live/S11646715/pE3ax0lT0rBd/playlist.m3u8
 NOSUB,IT,Tele Golfo RTG,,https://nrvideo1.newradio.it:1936/vmbjrayngd/vmbjrayngd/playlist.m3u8
@@ -4753,7 +4785,6 @@ NOSUB,IT,Tele8 Tv,,https://57068da1deb21.streamlock.net/teletv8/teletv8/playlist
 NOSUB,IT,Telecolor,,https://1aadf145546f475282c5b4e658c0ac4b.msvdn.net/live/324149/hlbAWtl/playlist.m3u8
 NOSUB,IT,Telecolore Salerno,,https://stream10.xdevel.com/video14s975955-1911/stream/playlist.m3u8
 NOSUB,MX,TeleFormula,,https://mdstrm.com/live-stream-playlist/62f2c855f7981b5a5a2d8763.m3u8
-NOSUB,IT,Teleitalia 41,,https://streaming.softwarecreation.it/teleitalia/teleitalia/playlist.m3u8
 NOSUB,IT,Teleleonessa,,http://wms.shared.streamshow.it:1935/teleleonessa/teleleonessa/live.m3u8
 NOSUB,IT,TeleMajg,,https://59d7d6f47d7fc.streamlock.net/telemajg/telemajg/playlist.m3u8
 NOSUB,AR,Telemax,,https://stream-gtlc.telecentro.net.ar/hls/telemaxhls/main.m3u8
@@ -4765,7 +4796,6 @@ NOSUB,CH,Teleticino,,https://vstream-cdn.ch/hls/teleticino_720p/index.m3u8
 NOSUB,IT,Teleuniverso,,https://stream.ets-sistemi.it:19360/teleuniverso/teleuniverso.m3u8
 NOSUB,ES,Televisión Canaria Ⓨ,,https://rtvclive.flumotion.cloud/rtvc1live/smil:channel1PRG.smil/playlist.m3u8
 NOSUB,BA,Televizija 5,,https://balkanmedia.dynu.net/hls/tv5web.m3u8
-NOSUB,BA,Televizija Republike Srpske (RTRS),,https://parh.rtrs.tv/tv/live/playlist.m3u8
 NOSUB,PL,Telewizja iTTV (1080p),,https://5d84fe297ee2b.streamlock.net/sercanie/scj_florek.stream_aac/playlist.m3u8
 NOSUB,IE,TG4,,https://fastly.live.brightcove.com/6384196213112/eu-west-1/1555966122001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoieDl2YzlnLmVncmVzcy55ODN1ZWIiLCJhY2NvdW50X2lkIjoiMTU1NTk2NjEyMjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyIxNTU1OTY2MTIyMDAxIl0sImp0aSI6IjYzODQxOTYyMTMxMTIifQ.Co2xR3kmJBoxTaFTpwU0b37lJ05vNt-y32-SwfM26EA/chunklist.m3u8
 NOSUB,UK,The Diary Of A CEO (1080p),,https://d27cdwalt3313h.cloudfront.net/TheDiaryofACEO_GB.m3u8
@@ -4781,6 +4811,7 @@ NOSUB,IT,TRC Santeramo,,https://stream7.livinlive.it/trc/trc/playlist.m3u8
 NOSUB,IT,TRG Media,,https://www.trgmedia.it/hls/livestreamHD.m3u8
 NOSUB,IT,TRSP Tele Radio San Pietro,,https://5a1178b42cc03.streamlock.net/trsptv/trsptv/playlist.m3u8
 NOSUB,GR,TRT,,https://av.hellasnet.tv/rst/trt/index.m3u8
+NOSUB,TR,TRT 1,,https://tv-trt1.medya.trt.com.tr/master.m3u8
 NOSUB,TR,TRT 2 Ⓖ,,https://tv-trt2.medya.trt.com.tr/master.m3u8
 NOSUB,TR,TRT Avaz,,https://tv-trtavaz.medya.trt.com.tr/master.m3u8
 NOSUB,TR,TRT EBA Ortaokul,,https://tv-e-okul01.medya.trt.com.tr/master.m3u8
@@ -4822,7 +4853,6 @@ NOSUB,KR,UBC TV,,https://stream.ubc.co.kr/hls/ubctvstream/index.m3u8
 NOSUB,IT,Umbria Tv,,https://umbriatv.stream.rubidia.it:8083/live/umbriatv/playlist.m3u8
 NOSUB,IT,UniNettuno University TV Ⓖ,,https://stream6-rai-it.akamaized.net/live/uninettuno/playlist.m3u8
 NOSUB,IT,Uno4 Tv,,https://cdn.uno4.it/index.m3u8
-NOSUB,CZ,UTV,,https://vysilani.zaktv.cz/broadcast/hls/utv/index.m3u8
 NOSUB,IT,Vera Tv,,https://cdn9.streamshow.it/cloud-veratv/veratv/playlist.m3u8
 NOSUB,UK,Vevo '90s & '00s (1080p),,https://d1cj21il6keqa2.cloudfront.net/playlist.m3u8
 NOSUB,,Vevo Pop,,https://amg00056-amg00056c8-rakuten-it-3239.playouts.now.amagi.tv/playlist.m3u8
@@ -4841,7 +4871,6 @@ NOSUB,GR,Vouli TV,,https://diavlos-cache.cnt.grnet.gr/parltv/webtv-1b.sdp/playli
 NOSUB,CZ,Východoceská TV,,https://stream.polar.cz/vctv/vctvlive-1/playlist.m3u8
 NOSUB,PL,W Polsce PL (720p),,https://str.onnetwork.tv/hls/onnet-358726_hi/index.m3u8
 NOSUB,AT,W24,,https://ms01.w24.at/W24/smil:liveevent.smil/playlist.m3u8
-NOSUB,NG,Wazobia Max TV Nigeria,,https://wazobia.live:8333/channel/wmax.m3u8
 NOSUB,NG,Wazobia Max TV Port Harcourt,,https://wazobia.live:8333/channel/wmaxph.m3u8
 NOSUB,UK,Wild Planet (1080p),,https://d1h8whhtg5u7om.cloudfront.net/WildPlanet_GB.m3u8
 NOSUB,TM,Yaslyk,,https://alpha.tv.online.tm/hls/ch002.m3u8
